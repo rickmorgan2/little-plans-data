@@ -304,3 +304,5 @@
 {"ts":"2026-11-27T19:29:57.484Z","skill":"smithsonian-events","ok":true,"fetched":142,"added":1,"updated":141,"ms":1596}
 {"ts":"2026-11-28T18:16:23.126Z","skill":"nps-events","ok":true,"fetched":33,"added":0,"updated":33,"ms":1281}
 {"ts":"2026-11-28T18:16:24.728Z","skill":"smithsonian-events","ok":true,"fetched":142,"added":3,"updated":139,"ms":1602}
+{"ts":"2026-11-29T18:43:50.128Z","skill":"nps-events","ok":true,"fetched":31,"added":0,"updated":31,"ms":1252}
+{"ts":"2026-11-29T18:43:51.484Z","skill":"smithsonian-events","ok":true,"fetched":140,"added":2,"updated":138,"ms":1356}
