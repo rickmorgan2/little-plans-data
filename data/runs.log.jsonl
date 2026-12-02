@@ -309,3 +309,5 @@
 {"ts":"2026-11-30T23:26:53.191Z","skill":"nps-events","ok":true,"fetched":30,"added":1,"updated":29,"ms":1707}
 {"ts":"2026-11-30T23:27:19.439Z","skill":"smithsonian-events","ok":true,"fetched":143,"added":5,"updated":138,"ms":26248}
 {"ts":"2026-12-01T00:07:15.579Z","skill":"dc-rec-facilities","ok":true,"fetched":147,"added":0,"updated":147,"ms":638}
+{"ts":"2026-12-02T08:02:03.884Z","skill":"nps-events","ok":true,"fetched":32,"added":2,"updated":30,"ms":1090}
+{"ts":"2026-12-02T08:02:05.587Z","skill":"smithsonian-events","ok":true,"fetched":142,"added":7,"updated":135,"ms":1703}
