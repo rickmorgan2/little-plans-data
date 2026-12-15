@@ -1,49 +1,5 @@
 [
  {
-  "id": "nps-cfc0705404",
-  "source": "nps-events",
-  "title": "Fun with Flora and Fauna",
-  "desc": "Spend Friday afternoons and Sunday mornings at Rock Creek Park learning about our wild and wonderful urban oasis ! Par k Rangers will teach kids (and people of all ages) about the fantastic flora and fauna in the park. Meet the ranger on the front porch of the Nature Center.",
-  "start": "2026-12-13T10:00:00-05:00",
-  "end": "2026-12-13T10:30:00-05:00",
-  "venue": {
-   "name": "Rock Creek Park",
-   "address": null,
-   "lat": null,
-   "lon": null
-  },
-  "age_min_m": 0,
-  "age_max_m": null,
-  "cost": "free",
-  "setting": "out",
-  "weather": "any",
-  "url": "https://www.nps.gov/planyourvisit/event-search.htm",
-  "status": "draft",
-  "fetched_at": "2026-12-13T02:03:30.193Z"
- },
- {
-  "id": "nps-f55cc761db",
-  "source": "nps-events",
-  "title": "Ranger Tours at the Old Stone House",
-  "desc": "Step back in time with a ranger-led tour of the Old Stone House, the oldest building in the nation’s capital. Discover what life was like in the 18th century as you explore its simple rooms, learn about early residents, and uncover the stories hidden within its stone walls. Perfect for visitors of all ages, this short tour offers a glimpse into everyday colonial life right in the heart of the city",
-  "start": "2026-12-13T11:30:00-05:00",
-  "end": "2026-12-13T12:00:00-05:00",
-  "venue": {
-   "name": "Rock Creek Park",
-   "address": null,
-   "lat": null,
-   "lon": null
-  },
-  "age_min_m": 0,
-  "age_max_m": null,
-  "cost": "free",
-  "setting": "out",
-  "weather": "any",
-  "url": "https://www.nps.gov/planyourvisit/event-search.htm",
-  "status": "draft",
-  "fetched_at": "2026-12-13T02:03:30.190Z"
- },
- {
   "id": "nps-75c0aa3bc2",
   "source": "nps-events",
   "title": "Books and Beyond with a Ranger at the Peirce Mill Barn",
@@ -63,7 +19,7 @@
   "weather": "any",
   "url": "https://www.nps.gov/planyourvisit/event-search.htm",
   "status": "draft",
-  "fetched_at": "2026-12-14T01:58:16.916Z"
+  "fetched_at": "2026-12-15T07:43:17.792Z"
  },
  {
   "id": "nps-4391006f2c",
@@ -85,7 +41,7 @@
   "weather": "any",
   "url": "https://www.nps.gov/planyourvisit/event-search.htm",
   "status": "draft",
-  "fetched_at": "2026-12-14T01:58:16.917Z"
+  "fetched_at": "2026-12-15T07:43:17.792Z"
  },
  {
   "id": "nps-e5b4c6833c",
@@ -107,7 +63,7 @@
   "weather": "any",
   "url": "https://www.nps.gov/planyourvisit/event-search.htm",
   "status": "draft",
-  "fetched_at": "2026-12-14T01:58:16.908Z"
+  "fetched_at": "2026-12-15T07:43:17.787Z"
  },
  {
   "id": "nps-579c2013f8",
@@ -129,7 +85,7 @@
   "weather": "any",
   "url": "https://www.nps.gov/planyourvisit/event-search.htm",
   "status": "draft",
-  "fetched_at": "2026-12-14T01:58:16.910Z"
+  "fetched_at": "2026-12-15T07:43:17.788Z"
  },
  {
   "id": "nps-ed02f24809",
@@ -151,7 +107,7 @@
   "weather": "any",
   "url": "https://www.nps.gov/planyourvisit/event-search.htm",
   "status": "draft",
-  "fetched_at": "2026-12-14T01:58:16.917Z"
+  "fetched_at": "2026-12-15T07:43:17.792Z"
  },
  {
   "id": "nps-b9f1c6bff8",
@@ -173,7 +129,7 @@
   "weather": "any",
   "url": "https://www.nps.gov/planyourvisit/event-search.htm",
   "status": "draft",
-  "fetched_at": "2026-12-14T01:58:16.914Z"
+  "fetched_at": "2026-12-15T07:43:17.790Z"
  },
  {
   "id": "nps-4640f09c6f",
@@ -195,7 +151,7 @@
   "weather": "any",
   "url": "https://www.nps.gov/planyourvisit/event-search.htm",
   "status": "draft",
-  "fetched_at": "2026-12-14T01:58:16.910Z"
+  "fetched_at": "2026-12-15T07:43:17.788Z"
  },
  {
   "id": "nps-3ba4721423",
@@ -239,7 +195,7 @@
   "weather": "any",
   "url": "https://www.nps.gov/planyourvisit/event-search.htm",
   "status": "draft",
-  "fetched_at": "2026-12-14T01:58:16.910Z"
+  "fetched_at": "2026-12-15T07:43:17.788Z"
  },
  {
   "id": "nps-904c5498b3",
@@ -261,7 +217,7 @@
   "weather": "any",
   "url": "https://www.nps.gov/planyourvisit/event-search.htm",
   "status": "draft",
-  "fetched_at": "2026-12-14T01:58:16.915Z"
+  "fetched_at": "2026-12-15T07:43:17.791Z"
  },
  {
   "id": "nps-b640e18221",
@@ -283,7 +239,7 @@
   "weather": "any",
   "url": "https://www.nps.gov/planyourvisit/event-search.htm",
   "status": "draft",
-  "fetched_at": "2026-12-14T01:58:16.911Z"
+  "fetched_at": "2026-12-15T07:43:17.788Z"
  },
  {
   "id": "nps-5626ecdac1",
@@ -305,7 +261,7 @@
   "weather": "any",
   "url": "https://www.nps.gov/planyourvisit/event-search.htm",
   "status": "draft",
-  "fetched_at": "2026-12-14T01:58:16.908Z"
+  "fetched_at": "2026-12-15T07:43:17.787Z"
  },
  {
   "id": "nps-126fee33e0",
@@ -327,7 +283,7 @@
   "weather": "any",
   "url": "https://www.nps.gov/planyourvisit/event-search.htm",
   "status": "draft",
-  "fetched_at": "2026-12-14T01:58:16.911Z"
+  "fetched_at": "2026-12-15T07:43:17.788Z"
  },
  {
   "id": "nps-7b6fe34c4f",
@@ -349,7 +305,7 @@
   "weather": "any",
   "url": "https://www.nps.gov/planyourvisit/event-search.htm",
   "status": "draft",
-  "fetched_at": "2026-12-14T01:58:16.915Z"
+  "fetched_at": "2026-12-15T07:43:17.791Z"
  },
  {
   "id": "nps-b75aaa0680",
@@ -371,7 +327,7 @@
   "weather": "any",
   "url": "https://www.nps.gov/planyourvisit/event-search.htm",
   "status": "draft",
-  "fetched_at": "2026-12-14T01:58:16.911Z"
+  "fetched_at": "2026-12-15T07:43:17.789Z"
  },
  {
   "id": "nps-ebefc32c3f",
@@ -393,7 +349,7 @@
   "weather": "any",
   "url": "https://www.nps.gov/planyourvisit/event-search.htm",
   "status": "draft",
-  "fetched_at": "2026-12-14T01:58:16.908Z"
+  "fetched_at": "2026-12-15T07:43:17.787Z"
  },
  {
   "id": "nps-6890a73d5c",
@@ -415,7 +371,7 @@
   "weather": "any",
   "url": "https://www.nps.gov/planyourvisit/event-search.htm",
   "status": "draft",
-  "fetched_at": "2026-12-14T01:58:16.911Z"
+  "fetched_at": "2026-12-15T07:43:17.789Z"
  },
  {
   "id": "nps-b05d90eb5f",
@@ -437,7 +393,7 @@
   "weather": "any",
   "url": "https://www.nps.gov/planyourvisit/event-search.htm",
   "status": "draft",
-  "fetched_at": "2026-12-14T01:58:16.915Z"
+  "fetched_at": "2026-12-15T07:43:17.791Z"
  },
  {
   "id": "nps-80a965ce17",
@@ -459,7 +415,7 @@
   "weather": "any",
   "url": "https://www.nps.gov/planyourvisit/event-search.htm",
   "status": "draft",
-  "fetched_at": "2026-12-14T01:58:16.911Z"
+  "fetched_at": "2026-12-15T07:43:17.789Z"
  },
  {
   "id": "nps-ca14418bdd",
@@ -481,7 +437,7 @@
   "weather": "any",
   "url": "https://www.nps.gov/planyourvisit/event-search.htm",
   "status": "draft",
-  "fetched_at": "2026-12-14T01:58:16.908Z"
+  "fetched_at": "2026-12-15T07:43:17.787Z"
  },
  {
   "id": "nps-8dc19c88e2",
@@ -503,7 +459,7 @@
   "weather": "any",
   "url": "https://www.nps.gov/planyourvisit/event-search.htm",
   "status": "draft",
-  "fetched_at": "2026-12-14T01:58:16.912Z"
+  "fetched_at": "2026-12-15T07:43:17.789Z"
  },
  {
   "id": "nps-1c2e6039e6",
@@ -525,7 +481,7 @@
   "weather": "any",
   "url": "https://www.nps.gov/planyourvisit/event-search.htm",
   "status": "draft",
-  "fetched_at": "2026-12-14T01:58:16.915Z"
+  "fetched_at": "2026-12-15T07:43:17.791Z"
  },
  {
   "id": "nps-8149a5d69a",
@@ -547,7 +503,7 @@
   "weather": "any",
   "url": "https://www.nps.gov/planyourvisit/event-search.htm",
   "status": "draft",
-  "fetched_at": "2026-12-14T01:58:16.912Z"
+  "fetched_at": "2026-12-15T07:43:17.789Z"
  },
  {
   "id": "nps-c4eb306966",
@@ -569,7 +525,7 @@
   "weather": "any",
   "url": "https://www.nps.gov/planyourvisit/event-search.htm",
   "status": "draft",
-  "fetched_at": "2026-12-14T01:58:16.909Z"
+  "fetched_at": "2026-12-15T07:43:17.787Z"
  },
  {
   "id": "nps-36c3ffb8d9",
@@ -591,7 +547,7 @@
   "weather": "any",
   "url": "https://www.nps.gov/planyourvisit/event-search.htm",
   "status": "draft",
-  "fetched_at": "2026-12-14T01:58:16.912Z"
+  "fetched_at": "2026-12-15T07:43:17.789Z"
  },
  {
   "id": "nps-20b2c9ffc7",
@@ -613,7 +569,7 @@
   "weather": "any",
   "url": "https://www.nps.gov/planyourvisit/event-search.htm",
   "status": "draft",
-  "fetched_at": "2026-12-14T01:58:16.915Z"
+  "fetched_at": "2026-12-15T07:43:17.791Z"
  },
  {
   "id": "nps-ab87d69f29",
@@ -635,6 +591,6 @@
   "weather": "any",
   "url": "https://www.nps.gov/planyourvisit/event-search.htm",
   "status": "draft",
-  "fetched_at": "2026-12-14T01:58:16.912Z"
+  "fetched_at": "2026-12-15T07:43:17.789Z"
  }
 ]
