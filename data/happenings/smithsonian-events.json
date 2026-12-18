@@ -19,7 +19,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D204485228",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.471Z"
+  "fetched_at": "2026-12-18T16:19:57.563Z"
  },
  {
   "id": "sie-9f73e0a2d3",
@@ -41,51 +41,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D205645689",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.471Z"
- },
- {
-  "id": "sie-421b866106",
-  "source": "smithsonian-events",
-  "title": "Spark!Lab",
-  "desc": "Spark!Lab is where museum visitors become inventors. The Lemelson Center for the Study of Invention and Innovation invites children between the ages of 6 and 12 to create, collaborate, explore, test, experiment and invent. Activities for children and families incorporate traditional science, technology, engineering and math (STEM) with art, history and creativity.",
-  "start": "2026-12-16T10:00:00-05:00",
-  "end": "2026-12-16T16:00:00-05:00",
-  "venue": {
-   "name": "American History Museum",
-   "address": null,
-   "lat": null,
-   "lon": null
-  },
-  "age_min_m": null,
-  "age_max_m": null,
-  "cost": "free",
-  "setting": "out",
-  "weather": "unknown",
-  "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159894",
-  "status": "draft",
-  "fetched_at": "2026-12-16T19:56:31.637Z"
- },
- {
-  "id": "sie-6a0dbbe276",
-  "source": "smithsonian-events",
-  "title": "Wonderplace",
-  "desc": "This learning space designed especially for children ages six and under combines age appropriate activities with museum collections and touchable objects to provide a gateway to history and a place to exercise curiosity for the youngest historians. &#160; Admission to Wonderplace is on a first come, first-served basis. At busy times, we may use FREE, timed tickets to minimize wait time if needed. ",
-  "start": "2026-12-16T10:00:00-05:00",
-  "end": "2026-12-16T16:00:00-05:00",
-  "venue": {
-   "name": "American History Museum",
-   "address": null,
-   "lat": null,
-   "lon": null
-  },
-  "age_min_m": null,
-  "age_max_m": null,
-  "cost": "free",
-  "setting": "out",
-  "weather": "unknown",
-  "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179455660",
-  "status": "draft",
-  "fetched_at": "2026-12-16T19:56:31.637Z"
+  "fetched_at": "2026-12-18T16:19:57.563Z"
  },
  {
   "id": "sie-58da25fb63",
@@ -217,7 +173,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159896",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.474Z"
+  "fetched_at": "2026-12-18T16:19:57.564Z"
  },
  {
   "id": "sie-fd7966d88e",
@@ -239,7 +195,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179458899",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.474Z"
+  "fetched_at": "2026-12-18T16:19:57.564Z"
  },
  {
   "id": "sie-20ff7e4c4b",
@@ -283,7 +239,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207817556",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.474Z"
+  "fetched_at": "2026-12-18T16:19:57.564Z"
  },
  {
   "id": "sie-89d986943f",
@@ -305,7 +261,29 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D212272314",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.474Z"
+  "fetched_at": "2026-12-18T16:19:57.565Z"
+ },
+ {
+  "id": "sie-1f241e3183",
+  "source": "smithsonian-events",
+  "title": "Puro Ritmo! The Musical Journey of Salsa Exhibition Highlights Tour",
+  "desc": "Experience the rhythm, history, and energy of salsa music through a guided tour of \"&#161;Puro Ritmo! The Musical Journey of Salsa,\" a bilingual multimedia exhibition presented by the Smithsonian&#8217;s National Museum of the American Latino and on view in the Molina Family Latino Gallery at the National Museum of American History. This vibrant exhibition traces salsa&#8217;s journey from its Afr",
+  "start": "2026-12-18T10:30:00-05:00",
+  "end": "2026-12-18T11:30:00-05:00",
+  "venue": {
+   "name": "American History Museum",
+   "address": null,
+   "lat": null,
+   "lon": null
+  },
+  "age_min_m": null,
+  "age_max_m": null,
+  "cost": "free",
+  "setting": "out",
+  "weather": "unknown",
+  "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215708727",
+  "status": "draft",
+  "fetched_at": "2026-12-18T16:19:57.565Z"
  },
  {
   "id": "sie-f627296afa",
@@ -327,7 +305,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D212272324",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.475Z"
+  "fetched_at": "2026-12-18T16:19:57.565Z"
  },
  {
   "id": "sie-134c8a4f09",
@@ -349,7 +327,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207172251",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.475Z"
+  "fetched_at": "2026-12-18T16:19:57.566Z"
  },
  {
   "id": "sie-a515908e43",
@@ -371,7 +349,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159897",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.475Z"
+  "fetched_at": "2026-12-18T16:19:57.566Z"
  },
  {
   "id": "sie-6654553f70",
@@ -393,7 +371,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179459255",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.475Z"
+  "fetched_at": "2026-12-18T16:19:57.566Z"
  },
  {
   "id": "sie-cfe31efdf2",
@@ -415,7 +393,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D212272315",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.476Z"
+  "fetched_at": "2026-12-18T16:19:57.568Z"
  },
  {
   "id": "sie-98a52bebe4",
@@ -437,7 +415,29 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D212886163",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.476Z"
+  "fetched_at": "2026-12-18T16:19:57.567Z"
+ },
+ {
+  "id": "sie-8b5e04d4d2",
+  "source": "smithsonian-events",
+  "title": "Puro Ritmo! The Musical Journey of Salsa Exhibition Highlights Tour",
+  "desc": "Experience the rhythm, history, and energy of salsa music through a guided tour of \"&#161;Puro Ritmo! The Musical Journey of Salsa,\" a bilingual multimedia exhibition presented by the Smithsonian&#8217;s National Museum of the American Latino and on view in the Molina Family Latino Gallery at the National Museum of American History. This vibrant exhibition traces salsa&#8217;s journey from its Afr",
+  "start": "2026-12-19T10:30:00-05:00",
+  "end": "2026-12-19T11:30:00-05:00",
+  "venue": {
+   "name": "American History Museum",
+   "address": null,
+   "lat": null,
+   "lon": null
+  },
+  "age_min_m": null,
+  "age_max_m": null,
+  "cost": "free",
+  "setting": "out",
+  "weather": "unknown",
+  "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215708728",
+  "status": "draft",
+  "fetched_at": "2026-12-18T16:19:57.569Z"
  },
  {
   "id": "sie-44f56aa041",
@@ -459,7 +459,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D209027947",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.476Z"
+  "fetched_at": "2026-12-18T16:19:57.569Z"
  },
  {
   "id": "sie-659541d0c4",
@@ -503,7 +503,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D212272325",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.477Z"
+  "fetched_at": "2026-12-18T16:19:57.569Z"
  },
  {
   "id": "sie-5227c5e5af",
@@ -525,7 +525,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159898",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.477Z"
+  "fetched_at": "2026-12-18T16:19:57.570Z"
  },
  {
   "id": "sie-80e1de444b",
@@ -547,7 +547,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179460571",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.477Z"
+  "fetched_at": "2026-12-18T16:19:57.570Z"
  },
  {
   "id": "sie-0636395bc7",
@@ -569,7 +569,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D212728425",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.477Z"
+  "fetched_at": "2026-12-18T16:19:57.570Z"
  },
  {
   "id": "sie-4c340b23da",
@@ -591,7 +591,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211806314",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.478Z"
+  "fetched_at": "2026-12-18T16:19:57.571Z"
  },
  {
   "id": "sie-8c6e9bb093",
@@ -613,7 +613,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159899",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.478Z"
+  "fetched_at": "2026-12-18T16:19:57.571Z"
  },
  {
   "id": "sie-3af0e1560c",
@@ -635,7 +635,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179455661",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.478Z"
+  "fetched_at": "2026-12-18T16:19:57.571Z"
  },
  {
   "id": "sie-4fd42d29ba",
@@ -657,7 +657,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159900",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.479Z"
+  "fetched_at": "2026-12-18T16:19:57.572Z"
  },
  {
   "id": "sie-38a90a3b67",
@@ -679,7 +679,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179545848",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.479Z"
+  "fetched_at": "2026-12-18T16:19:57.572Z"
  },
  {
   "id": "sie-275d5d5145",
@@ -701,7 +701,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159902",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.480Z"
+  "fetched_at": "2026-12-18T16:19:57.572Z"
  },
  {
   "id": "sie-8c9189dfa1",
@@ -723,7 +723,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179459256",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.480Z"
+  "fetched_at": "2026-12-18T16:19:57.573Z"
  },
  {
   "id": "sie-aab2ab4b57",
@@ -745,7 +745,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215061809",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.480Z"
+  "fetched_at": "2026-12-18T16:19:57.573Z"
  },
  {
   "id": "sie-70e006772b",
@@ -767,7 +767,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159903",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.480Z"
+  "fetched_at": "2026-12-18T16:19:57.573Z"
  },
  {
   "id": "sie-d1a14de182",
@@ -789,7 +789,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179460572",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.481Z"
+  "fetched_at": "2026-12-18T16:19:57.573Z"
  },
  {
   "id": "sie-267f982b37",
@@ -811,7 +811,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215061810",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.481Z"
+  "fetched_at": "2026-12-18T16:19:57.574Z"
  },
  {
   "id": "sie-a30168120f",
@@ -833,7 +833,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D193491092",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.481Z"
+  "fetched_at": "2026-12-18T16:19:57.574Z"
  },
  {
   "id": "sie-7209289416",
@@ -855,7 +855,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D213481223",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.482Z"
+  "fetched_at": "2026-12-18T16:19:57.575Z"
  },
  {
   "id": "sie-476d71b57a",
@@ -877,7 +877,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D212801687",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.482Z"
+  "fetched_at": "2026-12-18T16:19:57.575Z"
  },
  {
   "id": "sie-fb849654a4",
@@ -899,7 +899,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215061811",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.482Z"
+  "fetched_at": "2026-12-18T16:19:57.575Z"
  },
  {
   "id": "sie-00a507978e",
@@ -921,7 +921,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211806315",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.483Z"
+  "fetched_at": "2026-12-18T16:19:57.576Z"
  },
  {
   "id": "sie-7ea8010257",
@@ -943,7 +943,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215061812",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.483Z"
+  "fetched_at": "2026-12-18T16:19:57.576Z"
  },
  {
   "id": "sie-6c493c3c2e",
@@ -965,7 +965,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159904",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.484Z"
+  "fetched_at": "2026-12-18T16:19:57.577Z"
  },
  {
   "id": "sie-6e2da3aa70",
@@ -987,7 +987,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179641382",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.484Z"
+  "fetched_at": "2026-12-18T16:19:57.577Z"
  },
  {
   "id": "sie-d5a232aec9",
@@ -1009,7 +1009,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215061813",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.484Z"
+  "fetched_at": "2026-12-18T16:19:57.578Z"
  },
  {
   "id": "sie-c73a2b3542",
@@ -1031,7 +1031,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159905",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.485Z"
+  "fetched_at": "2026-12-18T16:19:57.578Z"
  },
  {
   "id": "sie-f48e9aaeec",
@@ -1053,7 +1053,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179545849",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.485Z"
+  "fetched_at": "2026-12-18T16:19:57.578Z"
  },
  {
   "id": "sie-f92eb97b5c",
@@ -1075,7 +1075,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215061814",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.486Z"
+  "fetched_at": "2026-12-18T16:19:57.579Z"
  },
  {
   "id": "sie-a5433cee95",
@@ -1097,7 +1097,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159906",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.487Z"
+  "fetched_at": "2026-12-18T16:19:57.579Z"
  },
  {
   "id": "sie-044317cf0e",
@@ -1119,7 +1119,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179648159",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.487Z"
+  "fetched_at": "2026-12-18T16:19:57.579Z"
  },
  {
   "id": "sie-c14aeebaa9",
@@ -1141,7 +1141,51 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D214885734",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.486Z"
+  "fetched_at": "2026-12-18T16:19:57.579Z"
+ },
+ {
+  "id": "sie-020a25a0c0",
+  "source": "smithsonian-events",
+  "title": "Puro Ritmo! The Musical Journey of Salsa Exhibition Highlights Tour",
+  "desc": "Experience the rhythm, history, and energy of salsa music through a guided tour of \"&#161;Puro Ritmo! The Musical Journey of Salsa,\" a bilingual multimedia exhibition presented by the Smithsonian&#8217;s National Museum of the American Latino and on view in the Molina Family Latino Gallery at the National Museum of American History. This vibrant exhibition traces salsa&#8217;s journey from its Afr",
+  "start": "2027-01-01T10:30:00-05:00",
+  "end": "2027-01-01T11:30:00-05:00",
+  "venue": {
+   "name": "American History Museum",
+   "address": null,
+   "lat": null,
+   "lon": null
+  },
+  "age_min_m": null,
+  "age_max_m": null,
+  "cost": "free",
+  "setting": "out",
+  "weather": "unknown",
+  "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215708729",
+  "status": "draft",
+  "fetched_at": "2026-12-18T16:19:57.580Z"
+ },
+ {
+  "id": "sie-e4b5876ca9",
+  "source": "smithsonian-events",
+  "title": "Puro Ritmo! The Musical Journey of Salsa Exhibition Highlights Tour",
+  "desc": "Experience the rhythm, history, and energy of salsa music through a guided tour of \"&#161;Puro Ritmo! The Musical Journey of Salsa,\" a bilingual multimedia exhibition presented by the Smithsonian&#8217;s National Museum of the American Latino and on view in the Molina Family Latino Gallery at the National Museum of American History. This vibrant exhibition traces salsa&#8217;s journey from its Afr",
+  "start": "2027-01-01T10:30:00-05:00",
+  "end": "2027-01-01T11:30:00-05:00",
+  "venue": {
+   "name": "American History Museum",
+   "address": null,
+   "lat": null,
+   "lon": null
+  },
+  "age_min_m": null,
+  "age_max_m": null,
+  "cost": "free",
+  "setting": "out",
+  "weather": "unknown",
+  "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215706966",
+  "status": "draft",
+  "fetched_at": "2026-12-18T16:19:57.580Z"
  },
  {
   "id": "sie-503aec3afa",
@@ -1163,7 +1207,29 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D212801729",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.487Z"
+  "fetched_at": "2026-12-18T16:19:57.580Z"
+ },
+ {
+  "id": "sie-f09ca496b4",
+  "source": "smithsonian-events",
+  "title": "Puro Ritmo! The Musical Journey of Salsa Exhibition Highlights Tour",
+  "desc": "Experience the rhythm, history, and energy of salsa music through a guided tour of \"&#161;Puro Ritmo! The Musical Journey of Salsa,\" a bilingual multimedia exhibition presented by the Smithsonian&#8217;s National Museum of the American Latino and on view in the Molina Family Latino Gallery at the National Museum of American History. This vibrant exhibition traces salsa&#8217;s journey from its Afr",
+  "start": "2027-01-01T13:30:00-05:00",
+  "end": "2027-01-01T14:30:00-05:00",
+  "venue": {
+   "name": "American History Museum",
+   "address": null,
+   "lat": null,
+   "lon": null
+  },
+  "age_min_m": null,
+  "age_max_m": null,
+  "cost": "free",
+  "setting": "out",
+  "weather": "unknown",
+  "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215708765",
+  "status": "draft",
+  "fetched_at": "2026-12-18T16:19:57.581Z"
  },
  {
   "id": "sie-43c2086898",
@@ -1185,7 +1251,29 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215061815",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.487Z"
+  "fetched_at": "2026-12-18T16:19:57.581Z"
+ },
+ {
+  "id": "sie-62b4d9aa98",
+  "source": "smithsonian-events",
+  "title": "Little Critters: Nature Play at the Bird House (Animal Diets)",
+  "desc": "Hungry for some fun? &#160; Join us for creative, drop-in play at the Zoo as we learn about how we feed all the animals at the Zoo. Little Critters: Nature Play is designed for ages 0-5 and their caregivers and families. Activities are designed with early learners in mind, but all ages are welcome. Parents and guardians must remain with their children. Location: Bird House Classroom",
+  "start": "2027-01-02T09:30:00-05:00",
+  "end": "2027-01-02T13:30:00-05:00",
+  "venue": {
+   "name": "National Zoo",
+   "address": null,
+   "lat": null,
+   "lon": null
+  },
+  "age_min_m": 0,
+  "age_max_m": 60,
+  "cost": "free",
+  "setting": "out",
+  "weather": "unknown",
+  "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215772715",
+  "status": "draft",
+  "fetched_at": "2026-12-18T16:19:57.581Z"
  },
  {
   "id": "sie-2188c9414b",
@@ -1207,7 +1295,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159907",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.487Z"
+  "fetched_at": "2026-12-18T16:19:57.581Z"
  },
  {
   "id": "sie-a26cd45805",
@@ -1229,7 +1317,73 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179650072",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.488Z"
+  "fetched_at": "2026-12-18T16:19:57.582Z"
+ },
+ {
+  "id": "sie-0abc5e3097",
+  "source": "smithsonian-events",
+  "title": "Puro Ritmo! The Musical Journey of Salsa Exhibition Highlights Tour",
+  "desc": "Experience the rhythm, history, and energy of salsa music through a guided tour of \"&#161;Puro Ritmo! The Musical Journey of Salsa,\" a bilingual multimedia exhibition presented by the Smithsonian&#8217;s National Museum of the American Latino and on view in the Molina Family Latino Gallery at the National Museum of American History. This vibrant exhibition traces salsa&#8217;s journey from its Afr",
+  "start": "2027-01-02T10:30:00-05:00",
+  "end": "2027-01-02T11:30:00-05:00",
+  "venue": {
+   "name": "American History Museum",
+   "address": null,
+   "lat": null,
+   "lon": null
+  },
+  "age_min_m": null,
+  "age_max_m": null,
+  "cost": "free",
+  "setting": "out",
+  "weather": "unknown",
+  "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215708730",
+  "status": "draft",
+  "fetched_at": "2026-12-18T16:19:57.582Z"
+ },
+ {
+  "id": "sie-abf8a108a7",
+  "source": "smithsonian-events",
+  "title": "Puro Ritmo! The Musical Journey of Salsa Exhibition Highlights Tour",
+  "desc": "Experience the rhythm, history, and energy of salsa music through a guided tour of \"&#161;Puro Ritmo! The Musical Journey of Salsa,\" a bilingual multimedia exhibition presented by the Smithsonian&#8217;s National Museum of the American Latino and on view in the Molina Family Latino Gallery at the National Museum of American History. This vibrant exhibition traces salsa&#8217;s journey from its Afr",
+  "start": "2027-01-02T10:30:00-05:00",
+  "end": "2027-01-02T11:30:00-05:00",
+  "venue": {
+   "name": "American History Museum",
+   "address": null,
+   "lat": null,
+   "lon": null
+  },
+  "age_min_m": null,
+  "age_max_m": null,
+  "cost": "free",
+  "setting": "out",
+  "weather": "unknown",
+  "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215706967",
+  "status": "draft",
+  "fetched_at": "2026-12-18T16:19:57.582Z"
+ },
+ {
+  "id": "sie-fd4253b5e1",
+  "source": "smithsonian-events",
+  "title": "Puro Ritmo! The Musical Journey of Salsa Exhibition Highlights Tour",
+  "desc": "Experience the rhythm, history, and energy of salsa music through a guided tour of \"&#161;Puro Ritmo! The Musical Journey of Salsa,\" a bilingual multimedia exhibition presented by the Smithsonian&#8217;s National Museum of the American Latino and on view in the Molina Family Latino Gallery at the National Museum of American History. This vibrant exhibition traces salsa&#8217;s journey from its Afr",
+  "start": "2027-01-02T13:30:00-05:00",
+  "end": "2027-01-02T14:30:00-05:00",
+  "venue": {
+   "name": "American History Museum",
+   "address": null,
+   "lat": null,
+   "lon": null
+  },
+  "age_min_m": null,
+  "age_max_m": null,
+  "cost": "free",
+  "setting": "out",
+  "weather": "unknown",
+  "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215708766",
+  "status": "draft",
+  "fetched_at": "2026-12-18T16:19:57.584Z"
  },
  {
   "id": "sie-7dd91daff7",
@@ -1251,7 +1405,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159908",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.488Z"
+  "fetched_at": "2026-12-18T16:19:57.584Z"
  },
  {
   "id": "sie-73c3143aff",
@@ -1273,13 +1427,13 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179650478",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.488Z"
+  "fetched_at": "2026-12-18T16:19:57.584Z"
  },
  {
   "id": "sie-5a16e4db7a",
   "source": "smithsonian-events",
   "title": "Anxious Body",
-  "desc": "Streaming in North America January 4&#8211;17. Living things, artificial things, geometric shapes, and lines. When these different things encounter one another, a new direction is born. In this short film, director Yoriko Mizushiri brings a sensory approach to everyday objects. Description adapted from MIYU Distribution. Director: Yoriko Mizushiri. Countries: France, Japan. Released: 2021. Length:",
+  "desc": "Streaming in North America January 4&#8211;17. Stream the film Living things, artificial things, geometric shapes, and lines. When these different things encounter one another, a new direction is born. In this short film, director Yoriko Mizushiri brings a sensory approach to everyday objects. Description adapted from MIYU Distribution. Director: Yoriko Mizushiri. Countries: France, Japan. Release",
   "start": "2027-01-04T00:00:00-05:00",
   "end": "2027-01-17T23:59:00-05:00",
   "venue": {
@@ -1295,13 +1449,13 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215602162",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.489Z"
+  "fetched_at": "2026-12-18T16:19:57.585Z"
  },
  {
   "id": "sie-354338f953",
   "source": "smithsonian-events",
   "title": "Ordinary Life",
-  "desc": "Streaming in North America January 4&#8211;17. In this short film, director Yoriko Mizushiri brings a sensory approach to depicting body parts. Ordinary life repeats itself every day. The succession of moments that we repeat over and over again is never the same, and everything changes and wavers. The moment we touch something, our consciousness can go to a place that does not exist anywhere in th",
+  "desc": "Streaming in North America January 4&#8211;17. Stream the film In this short film, director Yoriko Mizushiri brings a sensory approach to depicting body parts. Ordinary life repeats itself every day. The succession of moments that we repeat over and over again is never the same, and everything changes and wavers. The moment we touch something, our consciousness can go to a place that does not exis",
   "start": "2027-01-04T00:00:00-05:00",
   "end": "2027-01-17T23:59:00-05:00",
   "venue": {
@@ -1317,7 +1471,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215602243",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.489Z"
+  "fetched_at": "2026-12-18T16:19:57.585Z"
  },
  {
   "id": "sie-dc9f1f5224",
@@ -1339,7 +1493,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D214880780",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.489Z"
+  "fetched_at": "2026-12-18T16:19:57.585Z"
  },
  {
   "id": "sie-0dc2566e15",
@@ -1361,7 +1515,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207172275",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.490Z"
+  "fetched_at": "2026-12-18T16:19:57.586Z"
  },
  {
   "id": "sie-c49e63fe3e",
@@ -1383,7 +1537,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D213769016",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.490Z"
+  "fetched_at": "2026-12-18T16:19:57.586Z"
  },
  {
   "id": "sie-fb93f40f5f",
@@ -1405,7 +1559,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809367",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.490Z"
+  "fetched_at": "2026-12-18T16:19:57.586Z"
  },
  {
   "id": "sie-2e495b4051",
@@ -1427,7 +1581,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159909",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.491Z"
+  "fetched_at": "2026-12-18T16:19:57.587Z"
  },
  {
   "id": "sie-05f8110264",
@@ -1449,7 +1603,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179641383",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.491Z"
+  "fetched_at": "2026-12-18T16:19:57.587Z"
  },
  {
   "id": "sie-f70fa6b263",
@@ -1471,7 +1625,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207172276",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.491Z"
+  "fetched_at": "2026-12-18T16:19:57.587Z"
  },
  {
   "id": "sie-04917327b0",
@@ -1493,7 +1647,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159910",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.491Z"
+  "fetched_at": "2026-12-18T16:19:57.588Z"
  },
  {
   "id": "sie-cbfb2ee437",
@@ -1515,7 +1669,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179784481",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.492Z"
+  "fetched_at": "2026-12-18T16:19:57.588Z"
  },
  {
   "id": "sie-d5d09e92a6",
@@ -1537,7 +1691,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809377",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.492Z"
+  "fetched_at": "2026-12-18T16:19:57.588Z"
  },
  {
   "id": "sie-fe7cd55669",
@@ -1559,7 +1713,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809368",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.492Z"
+  "fetched_at": "2026-12-18T16:19:57.588Z"
  },
  {
   "id": "sie-5bc9d2709e",
@@ -1581,7 +1735,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159911",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.492Z"
+  "fetched_at": "2026-12-18T16:19:57.589Z"
  },
  {
   "id": "sie-b71d1213cc",
@@ -1603,7 +1757,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179648160",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.493Z"
+  "fetched_at": "2026-12-18T16:19:57.589Z"
  },
  {
   "id": "sie-b429fc5396",
@@ -1625,7 +1779,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D182388261",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.493Z"
+  "fetched_at": "2026-12-18T16:19:57.589Z"
  },
  {
   "id": "sie-e92ef9f881",
@@ -1647,7 +1801,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207817559",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.493Z"
+  "fetched_at": "2026-12-18T16:19:57.590Z"
  },
  {
   "id": "sie-093e0d92bf",
@@ -1669,7 +1823,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D202310103",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.493Z"
+  "fetched_at": "2026-12-18T16:19:57.590Z"
  },
  {
   "id": "sie-7ebcc3406c",
@@ -1691,7 +1845,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D214078107",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.494Z"
+  "fetched_at": "2026-12-18T16:19:57.590Z"
  },
  {
   "id": "sie-763df991a0",
@@ -1713,7 +1867,29 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207172277",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.494Z"
+  "fetched_at": "2026-12-18T16:19:57.590Z"
+ },
+ {
+  "id": "sie-db2e326684",
+  "source": "smithsonian-events",
+  "title": "Little Critters: Nature Play at the Bird House (Animal Diets)",
+  "desc": "Hungry for some fun? &#160; Join us for creative, drop-in play at the Zoo as we learn about how we feed all the animals at the Zoo. Little Critters: Nature Play is designed for ages 0-5 and their caregivers and families. Activities are designed with early learners in mind, but all ages are welcome. Parents and guardians must remain with their children. Location: Bird House Classroom",
+  "start": "2027-01-09T09:30:00-05:00",
+  "end": "2027-01-09T13:30:00-05:00",
+  "venue": {
+   "name": "National Zoo",
+   "address": null,
+   "lat": null,
+   "lon": null
+  },
+  "age_min_m": 0,
+  "age_max_m": 60,
+  "cost": "free",
+  "setting": "out",
+  "weather": "unknown",
+  "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215772716",
+  "status": "draft",
+  "fetched_at": "2026-12-18T16:19:57.591Z"
  },
  {
   "id": "sie-5597d3b188",
@@ -1735,7 +1911,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159912",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.494Z"
+  "fetched_at": "2026-12-18T16:19:57.593Z"
  },
  {
   "id": "sie-22ddcc95a2",
@@ -1757,7 +1933,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179650073",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.494Z"
+  "fetched_at": "2026-12-18T16:19:57.594Z"
  },
  {
   "id": "sie-e3498ad63b",
@@ -1779,7 +1955,29 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D214880806",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.495Z"
+  "fetched_at": "2026-12-18T16:19:57.594Z"
+ },
+ {
+  "id": "sie-13323bfc8e",
+  "source": "smithsonian-events",
+  "title": "The Soulful Kitchen: Creating Nourishing, Flavorful Meals with Ease",
+  "desc": "What if eating healthier in the new year was about nourishment, flavor, ease, and joy? Join Dr. Madea E. Allen, holistic chef and Doctor of East Asian Medicine, for an interactive culinary experience inspired by her signature Holistic Kitchen Revival system. Discover her Simple S.O.U.L.-ful Approach to Eating and learn how her Harmonious Plate framework takes the guesswork out of creating nourishi",
+  "start": "2027-01-09T12:00:00-05:00",
+  "end": "2027-01-09T14:00:00-05:00",
+  "venue": {
+   "name": "Anacostia Community Museum",
+   "address": null,
+   "lat": null,
+   "lon": null
+  },
+  "age_min_m": null,
+  "age_max_m": null,
+  "cost": "free",
+  "setting": "out",
+  "weather": "unknown",
+  "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215706765",
+  "status": "draft",
+  "fetched_at": "2026-12-18T16:19:57.594Z"
  },
  {
   "id": "sie-d073ea3c0a",
@@ -1801,7 +1999,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159913",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.495Z"
+  "fetched_at": "2026-12-18T16:19:57.595Z"
  },
  {
   "id": "sie-1b7c5bf979",
@@ -1823,7 +2021,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179650479",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.495Z"
+  "fetched_at": "2026-12-18T16:19:57.595Z"
  },
  {
   "id": "sie-4428a323e7",
@@ -1845,7 +2043,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D193481005",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.496Z"
+  "fetched_at": "2026-12-18T16:19:57.595Z"
  },
  {
   "id": "sie-5dcf540990",
@@ -1867,7 +2065,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D214880783",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.496Z"
+  "fetched_at": "2026-12-18T16:19:57.596Z"
  },
  {
   "id": "sie-baacc0deb3",
@@ -1889,7 +2087,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D212420637",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.496Z"
+  "fetched_at": "2026-12-18T16:19:57.596Z"
  },
  {
   "id": "sie-3489dd5be7",
@@ -1911,7 +2109,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D213769021",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.496Z"
+  "fetched_at": "2026-12-18T16:19:57.596Z"
  },
  {
   "id": "sie-1e8a9c97a1",
@@ -1933,7 +2131,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809369",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.497Z"
+  "fetched_at": "2026-12-18T16:19:57.596Z"
  },
  {
   "id": "sie-4cf6b3ce04",
@@ -1955,7 +2153,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159914",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.497Z"
+  "fetched_at": "2026-12-18T16:19:57.597Z"
  },
  {
   "id": "sie-b8646d003c",
@@ -1977,7 +2175,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179998133",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.498Z"
+  "fetched_at": "2026-12-18T16:19:57.597Z"
  },
  {
   "id": "sie-0873457534",
@@ -1999,7 +2197,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D212420638",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.498Z"
+  "fetched_at": "2026-12-18T16:19:57.598Z"
  },
  {
   "id": "sie-b428101e35",
@@ -2021,7 +2219,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159915",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.498Z"
+  "fetched_at": "2026-12-18T16:19:57.598Z"
  },
  {
   "id": "sie-7eb858b4b0",
@@ -2043,7 +2241,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179784482",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.498Z"
+  "fetched_at": "2026-12-18T16:19:57.598Z"
  },
  {
   "id": "sie-3322b96520",
@@ -2065,7 +2263,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809378",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.499Z"
+  "fetched_at": "2026-12-18T16:19:57.598Z"
  },
  {
   "id": "sie-908217ebfe",
@@ -2087,7 +2285,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809370",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.499Z"
+  "fetched_at": "2026-12-18T16:19:57.599Z"
  },
  {
   "id": "sie-43349c874e",
@@ -2109,7 +2307,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159916",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.499Z"
+  "fetched_at": "2026-12-18T16:19:57.599Z"
  },
  {
   "id": "sie-fb6424c195",
@@ -2131,7 +2329,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180003358",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.500Z"
+  "fetched_at": "2026-12-18T16:19:57.599Z"
  },
  {
   "id": "sie-92dca5f0d1",
@@ -2153,7 +2351,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D182388262",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.500Z"
+  "fetched_at": "2026-12-18T16:19:57.599Z"
  },
  {
   "id": "sie-c2e097f2f0",
@@ -2175,7 +2373,73 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207817560",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.500Z"
+  "fetched_at": "2026-12-18T16:19:57.600Z"
+ },
+ {
+  "id": "sie-d30e2652bf",
+  "source": "smithsonian-events",
+  "title": "Puro Ritmo! The Musical Journey of Salsa Exhibition Highlights Tour",
+  "desc": "Experience the rhythm, history, and energy of salsa music through a guided tour of \"&#161;Puro Ritmo! The Musical Journey of Salsa,\" a bilingual multimedia exhibition presented by the Smithsonian&#8217;s National Museum of the American Latino and on view in the Molina Family Latino Gallery at the National Museum of American History. This vibrant exhibition traces salsa&#8217;s journey from its Afr",
+  "start": "2027-01-15T10:30:00-05:00",
+  "end": "2027-01-15T11:30:00-05:00",
+  "venue": {
+   "name": "American History Museum",
+   "address": null,
+   "lat": null,
+   "lon": null
+  },
+  "age_min_m": null,
+  "age_max_m": null,
+  "cost": "free",
+  "setting": "out",
+  "weather": "unknown",
+  "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215708731",
+  "status": "draft",
+  "fetched_at": "2026-12-18T16:19:57.600Z"
+ },
+ {
+  "id": "sie-4d0286ae35",
+  "source": "smithsonian-events",
+  "title": "Puro Ritmo! The Musical Journey of Salsa Exhibition Highlights Tour",
+  "desc": "Experience the rhythm, history, and energy of salsa music through a guided tour of \"&#161;Puro Ritmo! The Musical Journey of Salsa,\" a bilingual multimedia exhibition presented by the Smithsonian&#8217;s National Museum of the American Latino and on view in the Molina Family Latino Gallery at the National Museum of American History. This vibrant exhibition traces salsa&#8217;s journey from its Afr",
+  "start": "2027-01-15T10:30:00-05:00",
+  "end": "2027-01-15T11:30:00-05:00",
+  "venue": {
+   "name": "American History Museum",
+   "address": null,
+   "lat": null,
+   "lon": null
+  },
+  "age_min_m": null,
+  "age_max_m": null,
+  "cost": "free",
+  "setting": "out",
+  "weather": "unknown",
+  "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215706968",
+  "status": "draft",
+  "fetched_at": "2026-12-18T16:19:57.600Z"
+ },
+ {
+  "id": "sie-d8192c9392",
+  "source": "smithsonian-events",
+  "title": "Puro Ritmo! The Musical Journey of Salsa Exhibition Highlights Tour",
+  "desc": "Experience the rhythm, history, and energy of salsa music through a guided tour of \"&#161;Puro Ritmo! The Musical Journey of Salsa,\" a bilingual multimedia exhibition presented by the Smithsonian&#8217;s National Museum of the American Latino and on view in the Molina Family Latino Gallery at the National Museum of American History. This vibrant exhibition traces salsa&#8217;s journey from its Afr",
+  "start": "2027-01-15T13:30:00-05:00",
+  "end": "2027-01-15T14:30:00-05:00",
+  "venue": {
+   "name": "American History Museum",
+   "address": null,
+   "lat": null,
+   "lon": null
+  },
+  "age_min_m": null,
+  "age_max_m": null,
+  "cost": "free",
+  "setting": "out",
+  "weather": "unknown",
+  "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215708767",
+  "status": "draft",
+  "fetched_at": "2026-12-18T16:19:57.600Z"
  },
  {
   "id": "sie-937a87e0bf",
@@ -2197,7 +2461,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D212420639",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.500Z"
+  "fetched_at": "2026-12-18T16:19:57.601Z"
  },
  {
   "id": "sie-d0b66db715",
@@ -2219,7 +2483,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159917",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.501Z"
+  "fetched_at": "2026-12-18T16:19:57.601Z"
  },
  {
   "id": "sie-5c36f7df7e",
@@ -2241,7 +2505,51 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180004918",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.501Z"
+  "fetched_at": "2026-12-18T16:19:57.601Z"
+ },
+ {
+  "id": "sie-deec9cb945",
+  "source": "smithsonian-events",
+  "title": "Puro Ritmo! The Musical Journey of Salsa Exhibition Highlights Tour",
+  "desc": "Experience the rhythm, history, and energy of salsa music through a guided tour of \"&#161;Puro Ritmo! The Musical Journey of Salsa,\" a bilingual multimedia exhibition presented by the Smithsonian&#8217;s National Museum of the American Latino and on view in the Molina Family Latino Gallery at the National Museum of American History. This vibrant exhibition traces salsa&#8217;s journey from its Afr",
+  "start": "2027-01-16T10:30:00-05:00",
+  "end": "2027-01-16T11:30:00-05:00",
+  "venue": {
+   "name": "American History Museum",
+   "address": null,
+   "lat": null,
+   "lon": null
+  },
+  "age_min_m": null,
+  "age_max_m": null,
+  "cost": "free",
+  "setting": "out",
+  "weather": "unknown",
+  "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215706969",
+  "status": "draft",
+  "fetched_at": "2026-12-18T16:19:57.601Z"
+ },
+ {
+  "id": "sie-c162fad171",
+  "source": "smithsonian-events",
+  "title": "Puro Ritmo! The Musical Journey of Salsa Exhibition Highlights Tour",
+  "desc": "Experience the rhythm, history, and energy of salsa music through a guided tour of \"&#161;Puro Ritmo! The Musical Journey of Salsa,\" a bilingual multimedia exhibition presented by the Smithsonian&#8217;s National Museum of the American Latino and on view in the Molina Family Latino Gallery at the National Museum of American History. This vibrant exhibition traces salsa&#8217;s journey from its Afr",
+  "start": "2027-01-16T10:30:00-05:00",
+  "end": "2027-01-16T11:30:00-05:00",
+  "venue": {
+   "name": "American History Museum",
+   "address": null,
+   "lat": null,
+   "lon": null
+  },
+  "age_min_m": null,
+  "age_max_m": null,
+  "cost": "free",
+  "setting": "out",
+  "weather": "unknown",
+  "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215708732",
+  "status": "draft",
+  "fetched_at": "2026-12-18T16:19:57.602Z"
  },
  {
   "id": "sie-5055368a53",
@@ -2263,7 +2571,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215336796",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.501Z"
+  "fetched_at": "2026-12-18T16:19:57.602Z"
  },
  {
   "id": "sie-d6bccab1e7",
@@ -2285,7 +2593,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D214880808",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.501Z"
+  "fetched_at": "2026-12-18T16:19:57.602Z"
  },
  {
   "id": "sie-01b6dd11c0",
@@ -2307,7 +2615,29 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215391140",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.502Z"
+  "fetched_at": "2026-12-18T16:19:57.602Z"
+ },
+ {
+  "id": "sie-877234d9d7",
+  "source": "smithsonian-events",
+  "title": "Puro Ritmo! The Musical Journey of Salsa Exhibition Highlights Tour",
+  "desc": "Experience the rhythm, history, and energy of salsa music through a guided tour of \"&#161;Puro Ritmo! The Musical Journey of Salsa,\" a bilingual multimedia exhibition presented by the Smithsonian&#8217;s National Museum of the American Latino and on view in the Molina Family Latino Gallery at the National Museum of American History. This vibrant exhibition traces salsa&#8217;s journey from its Afr",
+  "start": "2027-01-16T13:30:00-05:00",
+  "end": "2027-01-16T14:30:00-05:00",
+  "venue": {
+   "name": "American History Museum",
+   "address": null,
+   "lat": null,
+   "lon": null
+  },
+  "age_min_m": null,
+  "age_max_m": null,
+  "cost": "free",
+  "setting": "out",
+  "weather": "unknown",
+  "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215708768",
+  "status": "draft",
+  "fetched_at": "2026-12-18T16:19:57.602Z"
  },
  {
   "id": "sie-f7c3c085ef",
@@ -2329,7 +2659,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159918",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.502Z"
+  "fetched_at": "2026-12-18T16:19:57.603Z"
  },
  {
   "id": "sie-c4fe77ae56",
@@ -2351,7 +2681,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180005259",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.502Z"
+  "fetched_at": "2026-12-18T16:19:57.603Z"
  },
  {
   "id": "sie-13b08769d2",
@@ -2373,7 +2703,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207172296",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.503Z"
+  "fetched_at": "2026-12-18T16:19:57.603Z"
  },
  {
   "id": "sie-5ba871a8d4",
@@ -2395,7 +2725,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D213769081",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.503Z"
+  "fetched_at": "2026-12-18T16:19:57.604Z"
  },
  {
   "id": "sie-2d238a05a3",
@@ -2417,7 +2747,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809371",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.503Z"
+  "fetched_at": "2026-12-18T16:19:57.604Z"
  },
  {
   "id": "sie-596b6cae68",
@@ -2439,7 +2769,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159919",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.504Z"
+  "fetched_at": "2026-12-18T16:19:57.604Z"
  },
  {
   "id": "sie-b8a797f019",
@@ -2461,7 +2791,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179998134",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.504Z"
+  "fetched_at": "2026-12-18T16:19:57.604Z"
  },
  {
   "id": "sie-2744c965ac",
@@ -2483,7 +2813,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D206232389",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.504Z"
+  "fetched_at": "2026-12-18T16:19:57.605Z"
  },
  {
   "id": "sie-096ddd3e0f",
@@ -2505,7 +2835,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207172297",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.505Z"
+  "fetched_at": "2026-12-18T16:19:57.605Z"
  },
  {
   "id": "sie-afce0f3e30",
@@ -2527,7 +2857,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159920",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.505Z"
+  "fetched_at": "2026-12-18T16:19:57.605Z"
  },
  {
   "id": "sie-f56a8e5498",
@@ -2549,7 +2879,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180201731",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.505Z"
+  "fetched_at": "2026-12-18T16:19:57.605Z"
  },
  {
   "id": "sie-656bd6f978",
@@ -2571,7 +2901,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809379",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.505Z"
+  "fetched_at": "2026-12-18T16:19:57.605Z"
  },
  {
   "id": "sie-e8a49ab29b",
@@ -2593,7 +2923,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809372",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.505Z"
+  "fetched_at": "2026-12-18T16:19:57.606Z"
  },
  {
   "id": "sie-892190898c",
@@ -2615,7 +2945,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159921",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.506Z"
+  "fetched_at": "2026-12-18T16:19:57.606Z"
  },
  {
   "id": "sie-b3e5c1c9d3",
@@ -2637,7 +2967,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180003359",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.506Z"
+  "fetched_at": "2026-12-18T16:19:57.606Z"
  },
  {
   "id": "sie-8f39afd601",
@@ -2659,7 +2989,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D182388263",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.506Z"
+  "fetched_at": "2026-12-18T16:19:57.606Z"
  },
  {
   "id": "sie-2a92210d34",
@@ -2681,7 +3011,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207817561",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.506Z"
+  "fetched_at": "2026-12-18T16:19:57.607Z"
  },
  {
   "id": "sie-c48f0298bb",
@@ -2703,7 +3033,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207172298",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.507Z"
+  "fetched_at": "2026-12-18T16:19:57.607Z"
  },
  {
   "id": "sie-6c3d9a97ea",
@@ -2725,7 +3055,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159922",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.507Z"
+  "fetched_at": "2026-12-18T16:19:57.608Z"
  },
  {
   "id": "sie-9930b64586",
@@ -2747,7 +3077,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180004919",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.507Z"
+  "fetched_at": "2026-12-18T16:19:57.608Z"
  },
  {
   "id": "sie-155c0d0701",
@@ -2769,7 +3099,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D214880810",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.508Z"
+  "fetched_at": "2026-12-18T16:19:57.608Z"
  },
  {
   "id": "sie-3244b5d569",
@@ -2791,7 +3121,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159923",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.508Z"
+  "fetched_at": "2026-12-18T16:19:57.609Z"
  },
  {
   "id": "sie-893e0b8b19",
@@ -2813,7 +3143,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180005260",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.508Z"
+  "fetched_at": "2026-12-18T16:19:57.609Z"
  },
  {
   "id": "sie-a85344fdc6",
@@ -2835,7 +3165,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215336866",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.509Z"
+  "fetched_at": "2026-12-18T16:19:57.609Z"
  },
  {
   "id": "sie-a679084840",
@@ -2857,7 +3187,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D193481006",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.509Z"
+  "fetched_at": "2026-12-18T16:19:57.609Z"
  },
  {
   "id": "sie-3a3f176c3a",
@@ -2879,7 +3209,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D214880785",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.509Z"
+  "fetched_at": "2026-12-18T16:19:57.609Z"
  },
  {
   "id": "sie-84dfc01221",
@@ -2901,7 +3231,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207172372",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.509Z"
+  "fetched_at": "2026-12-18T16:19:57.610Z"
  },
  {
   "id": "sie-8304803d2f",
@@ -2923,7 +3253,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D213769085",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.510Z"
+  "fetched_at": "2026-12-18T16:19:57.610Z"
  },
  {
   "id": "sie-3371725442",
@@ -2945,7 +3275,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809373",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.510Z"
+  "fetched_at": "2026-12-18T16:19:57.610Z"
  },
  {
   "id": "sie-aab4fa50c2",
@@ -2967,7 +3297,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159924",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.510Z"
+  "fetched_at": "2026-12-18T16:19:57.611Z"
  },
  {
   "id": "sie-cf71f2f7f8",
@@ -2989,7 +3319,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180493176",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.510Z"
+  "fetched_at": "2026-12-18T16:19:57.611Z"
  },
  {
   "id": "sie-6e18bdc7f9",
@@ -3011,7 +3341,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D214477493",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.511Z"
+  "fetched_at": "2026-12-18T16:19:57.611Z"
  },
  {
   "id": "sie-6f3f4fe840",
@@ -3033,7 +3363,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207172373",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.511Z"
+  "fetched_at": "2026-12-18T16:19:57.611Z"
  },
  {
   "id": "sie-9681f1b724",
@@ -3055,7 +3385,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159925",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.511Z"
+  "fetched_at": "2026-12-18T16:19:57.611Z"
  },
  {
   "id": "sie-2d61dedf2e",
@@ -3077,7 +3407,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180201732",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.511Z"
+  "fetched_at": "2026-12-18T16:19:57.612Z"
  },
  {
   "id": "sie-20cfd02b57",
@@ -3099,7 +3429,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809380",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.512Z"
+  "fetched_at": "2026-12-18T16:19:57.612Z"
  },
  {
   "id": "sie-13dccf2303",
@@ -3121,7 +3451,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809374",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.512Z"
+  "fetched_at": "2026-12-18T16:19:57.612Z"
  },
  {
   "id": "sie-4cd1cc1512",
@@ -3143,7 +3473,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215222748",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.512Z"
+  "fetched_at": "2026-12-18T16:19:57.612Z"
  },
  {
   "id": "sie-5d5e072d74",
@@ -3165,7 +3495,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159926",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.512Z"
+  "fetched_at": "2026-12-18T16:19:57.613Z"
  },
  {
   "id": "sie-efdd834080",
@@ -3187,7 +3517,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180497950",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.513Z"
+  "fetched_at": "2026-12-18T16:19:57.613Z"
  },
  {
   "id": "sie-ab4312d9fb",
@@ -3209,7 +3539,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D182388264",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.513Z"
+  "fetched_at": "2026-12-18T16:19:57.613Z"
  },
  {
   "id": "sie-19c44b99d3",
@@ -3231,7 +3561,73 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207817562",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.513Z"
+  "fetched_at": "2026-12-18T16:19:57.613Z"
+ },
+ {
+  "id": "sie-188ac31cc4",
+  "source": "smithsonian-events",
+  "title": "Puro Ritmo! The Musical Journey of Salsa Exhibition Highlights Tour",
+  "desc": "Experience the rhythm, history, and energy of salsa music through a guided tour of \"&#161;Puro Ritmo! The Musical Journey of Salsa,\" a bilingual multimedia exhibition presented by the Smithsonian&#8217;s National Museum of the American Latino and on view in the Molina Family Latino Gallery at the National Museum of American History. This vibrant exhibition traces salsa&#8217;s journey from its Afr",
+  "start": "2027-01-29T10:30:00-05:00",
+  "end": "2027-01-29T11:30:00-05:00",
+  "venue": {
+   "name": "American History Museum",
+   "address": null,
+   "lat": null,
+   "lon": null
+  },
+  "age_min_m": null,
+  "age_max_m": null,
+  "cost": "free",
+  "setting": "out",
+  "weather": "unknown",
+  "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215708733",
+  "status": "draft",
+  "fetched_at": "2026-12-18T16:19:57.613Z"
+ },
+ {
+  "id": "sie-eab15ad40d",
+  "source": "smithsonian-events",
+  "title": "Puro Ritmo! The Musical Journey of Salsa Exhibition Highlights Tour",
+  "desc": "Experience the rhythm, history, and energy of salsa music through a guided tour of \"&#161;Puro Ritmo! The Musical Journey of Salsa,\" a bilingual multimedia exhibition presented by the Smithsonian&#8217;s National Museum of the American Latino and on view in the Molina Family Latino Gallery at the National Museum of American History. This vibrant exhibition traces salsa&#8217;s journey from its Afr",
+  "start": "2027-01-29T10:30:00-05:00",
+  "end": "2027-01-29T11:30:00-05:00",
+  "venue": {
+   "name": "American History Museum",
+   "address": null,
+   "lat": null,
+   "lon": null
+  },
+  "age_min_m": null,
+  "age_max_m": null,
+  "cost": "free",
+  "setting": "out",
+  "weather": "unknown",
+  "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215706970",
+  "status": "draft",
+  "fetched_at": "2026-12-18T16:19:57.614Z"
+ },
+ {
+  "id": "sie-c9a017d4b8",
+  "source": "smithsonian-events",
+  "title": "Puro Ritmo! The Musical Journey of Salsa Exhibition Highlights Tour",
+  "desc": "Experience the rhythm, history, and energy of salsa music through a guided tour of \"&#161;Puro Ritmo! The Musical Journey of Salsa,\" a bilingual multimedia exhibition presented by the Smithsonian&#8217;s National Museum of the American Latino and on view in the Molina Family Latino Gallery at the National Museum of American History. This vibrant exhibition traces salsa&#8217;s journey from its Afr",
+  "start": "2027-01-29T13:30:00-05:00",
+  "end": "2027-01-29T14:30:00-05:00",
+  "venue": {
+   "name": "American History Museum",
+   "address": null,
+   "lat": null,
+   "lon": null
+  },
+  "age_min_m": null,
+  "age_max_m": null,
+  "cost": "free",
+  "setting": "out",
+  "weather": "unknown",
+  "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215708769",
+  "status": "draft",
+  "fetched_at": "2026-12-18T16:19:57.614Z"
  },
  {
   "id": "sie-3c7ca5d820",
@@ -3253,7 +3649,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207172374",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.513Z"
+  "fetched_at": "2026-12-18T16:19:57.614Z"
  },
  {
   "id": "sie-874e9607be",
@@ -3275,7 +3671,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159927",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.514Z"
+  "fetched_at": "2026-12-18T16:19:57.614Z"
  },
  {
   "id": "sie-3e606804bc",
@@ -3297,7 +3693,51 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180498609",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.514Z"
+  "fetched_at": "2026-12-18T16:19:57.615Z"
+ },
+ {
+  "id": "sie-b2a055d2f2",
+  "source": "smithsonian-events",
+  "title": "Puro Ritmo! The Musical Journey of Salsa Exhibition Highlights Tour",
+  "desc": "Experience the rhythm, history, and energy of salsa music through a guided tour of \"&#161;Puro Ritmo! The Musical Journey of Salsa,\" a bilingual multimedia exhibition presented by the Smithsonian&#8217;s National Museum of the American Latino and on view in the Molina Family Latino Gallery at the National Museum of American History. This vibrant exhibition traces salsa&#8217;s journey from its Afr",
+  "start": "2027-01-30T10:30:00-05:00",
+  "end": "2027-01-30T11:30:00-05:00",
+  "venue": {
+   "name": "American History Museum",
+   "address": null,
+   "lat": null,
+   "lon": null
+  },
+  "age_min_m": null,
+  "age_max_m": null,
+  "cost": "free",
+  "setting": "out",
+  "weather": "unknown",
+  "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215708734",
+  "status": "draft",
+  "fetched_at": "2026-12-18T16:19:57.615Z"
+ },
+ {
+  "id": "sie-ae3c5575b8",
+  "source": "smithsonian-events",
+  "title": "Puro Ritmo! The Musical Journey of Salsa Exhibition Highlights Tour",
+  "desc": "Experience the rhythm, history, and energy of salsa music through a guided tour of \"&#161;Puro Ritmo! The Musical Journey of Salsa,\" a bilingual multimedia exhibition presented by the Smithsonian&#8217;s National Museum of the American Latino and on view in the Molina Family Latino Gallery at the National Museum of American History. This vibrant exhibition traces salsa&#8217;s journey from its Afr",
+  "start": "2027-01-30T10:30:00-05:00",
+  "end": "2027-01-30T11:30:00-05:00",
+  "venue": {
+   "name": "American History Museum",
+   "address": null,
+   "lat": null,
+   "lon": null
+  },
+  "age_min_m": null,
+  "age_max_m": null,
+  "cost": "free",
+  "setting": "out",
+  "weather": "unknown",
+  "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215706971",
+  "status": "draft",
+  "fetched_at": "2026-12-18T16:19:57.615Z"
  },
  {
   "id": "sie-f27c095351",
@@ -3319,7 +3759,29 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D214880812",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.514Z"
+  "fetched_at": "2026-12-18T16:19:57.615Z"
+ },
+ {
+  "id": "sie-97cc7a5733",
+  "source": "smithsonian-events",
+  "title": "Puro Ritmo! The Musical Journey of Salsa Exhibition Highlights Tour",
+  "desc": "Experience the rhythm, history, and energy of salsa music through a guided tour of \"&#161;Puro Ritmo! The Musical Journey of Salsa,\" a bilingual multimedia exhibition presented by the Smithsonian&#8217;s National Museum of the American Latino and on view in the Molina Family Latino Gallery at the National Museum of American History. This vibrant exhibition traces salsa&#8217;s journey from its Afr",
+  "start": "2027-01-30T13:30:00-05:00",
+  "end": "2027-01-30T14:30:00-05:00",
+  "venue": {
+   "name": "American History Museum",
+   "address": null,
+   "lat": null,
+   "lon": null
+  },
+  "age_min_m": null,
+  "age_max_m": null,
+  "cost": "free",
+  "setting": "out",
+  "weather": "unknown",
+  "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215708770",
+  "status": "draft",
+  "fetched_at": "2026-12-18T16:19:57.616Z"
  },
  {
   "id": "sie-2aabfe9953",
@@ -3341,7 +3803,7 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159928",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.514Z"
+  "fetched_at": "2026-12-18T16:19:57.616Z"
  },
  {
   "id": "sie-3dd66366dd",
@@ -3363,6 +3825,6 @@
   "weather": "unknown",
   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180500265",
   "status": "draft",
-  "fetched_at": "2026-12-17T16:39:34.514Z"
+  "fetched_at": "2026-12-18T16:19:57.616Z"
  }
 ]
