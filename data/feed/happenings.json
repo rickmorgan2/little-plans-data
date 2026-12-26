@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-25T17:15:20.477Z",
- "count": 212,
+ "generated": "2026-12-26T16:28:12.832Z",
+ "count": 213,
  "happenings": [
   {
    "id": "sie-de2a4767d3",
@@ -22,7 +22,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D204485228",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.412Z"
+   "fetched_at": "2026-12-26T16:28:12.690Z"
   },
   {
    "id": "sie-9f73e0a2d3",
@@ -44,51 +44,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D205645689",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.412Z"
-  },
-  {
-   "id": "sie-4fd42d29ba",
-   "source": "smithsonian-events",
-   "title": "CANCELLED - Spark!Lab",
-   "desc": "Spark!Lab is where museum visitors become inventors. The Lemelson Center for the Study of Invention and Innovation invites children between the ages of 6 and 12 to create, collaborate, explore, test, experiment and invent. Activities for children and families incorporate traditional science, technology, engineering and math (STEM) with art, history and creativity.",
-   "start": "2026-12-24T10:00:00-05:00",
-   "end": "2026-12-24T16:00:00-05:00",
-   "venue": {
-    "name": "American History Museum",
-    "address": null,
-    "lat": null,
-    "lon": null
-   },
-   "age_min_m": null,
-   "age_max_m": null,
-   "cost": "free",
-   "setting": "out",
-   "weather": "unknown",
-   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159900",
-   "status": "draft",
-   "fetched_at": "2026-12-24T17:19:05.583Z"
-  },
-  {
-   "id": "sie-38a90a3b67",
-   "source": "smithsonian-events",
-   "title": "CANCELLED - Wonderplace",
-   "desc": "This learning space designed especially for children ages six and under combines age appropriate activities with museum collections and touchable objects to provide a gateway to history and a place to exercise curiosity for the youngest historians. &#160; Admission to Wonderplace is on a first come, first-served basis. At busy times, we may use FREE, timed tickets to minimize wait time if needed. ",
-   "start": "2026-12-24T10:00:00-05:00",
-   "end": "2026-12-24T16:00:00-05:00",
-   "venue": {
-    "name": "American History Museum",
-    "address": null,
-    "lat": null,
-    "lon": null
-   },
-   "age_min_m": null,
-   "age_max_m": null,
-   "cost": "free",
-   "setting": "out",
-   "weather": "unknown",
-   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179545848",
-   "status": "draft",
-   "fetched_at": "2026-12-24T17:19:05.583Z"
+   "fetched_at": "2026-12-26T16:28:12.690Z"
   },
   {
    "id": "nps-3ba4721423",
@@ -132,7 +88,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159902",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.412Z"
+   "fetched_at": "2026-12-26T16:28:12.691Z"
   },
   {
    "id": "sie-8c9189dfa1",
@@ -154,7 +110,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179459256",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.413Z"
+   "fetched_at": "2026-12-26T16:28:12.691Z"
   },
   {
    "id": "nps-b8a465744e",
@@ -176,7 +132,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:19.178Z"
+   "fetched_at": "2026-12-26T16:28:11.186Z"
   },
   {
    "id": "sie-aab2ab4b57",
@@ -198,7 +154,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215061809",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.413Z"
+   "fetched_at": "2026-12-26T16:28:12.692Z"
   },
   {
    "id": "nps-904c5498b3",
@@ -220,7 +176,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:19.181Z"
+   "fetched_at": "2026-12-26T16:28:11.192Z"
   },
   {
    "id": "sie-70e006772b",
@@ -242,7 +198,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159903",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.413Z"
+   "fetched_at": "2026-12-26T16:28:12.692Z"
   },
   {
    "id": "sie-d1a14de182",
@@ -264,7 +220,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179460572",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.413Z"
+   "fetched_at": "2026-12-26T16:28:12.692Z"
   },
   {
    "id": "nps-b640e18221",
@@ -286,7 +242,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:19.178Z"
+   "fetched_at": "2026-12-26T16:28:11.187Z"
   },
   {
    "id": "sie-267f982b37",
@@ -308,7 +264,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215061810",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.413Z"
+   "fetched_at": "2026-12-26T16:28:12.693Z"
   },
   {
    "id": "sie-a30168120f",
@@ -330,7 +286,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D193491092",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.414Z"
+   "fetched_at": "2026-12-26T16:28:12.693Z"
   },
   {
    "id": "sie-7209289416",
@@ -352,7 +308,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D213481223",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.414Z"
+   "fetched_at": "2026-12-26T16:28:12.694Z"
   },
   {
    "id": "sie-476d71b57a",
@@ -374,7 +330,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D212801687",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.414Z"
+   "fetched_at": "2026-12-26T16:28:12.694Z"
   },
   {
    "id": "sie-fb849654a4",
@@ -396,7 +352,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215061811",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.414Z"
+   "fetched_at": "2026-12-26T16:28:12.694Z"
   },
   {
    "id": "sie-00a507978e",
@@ -418,7 +374,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211806315",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.414Z"
+   "fetched_at": "2026-12-26T16:28:12.695Z"
   },
   {
    "id": "sie-7ea8010257",
@@ -440,7 +396,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215061812",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.415Z"
+   "fetched_at": "2026-12-26T16:28:12.695Z"
   },
   {
    "id": "sie-6c493c3c2e",
@@ -462,7 +418,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159904",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.415Z"
+   "fetched_at": "2026-12-26T16:28:12.696Z"
   },
   {
    "id": "sie-6e2da3aa70",
@@ -484,7 +440,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179641382",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.415Z"
+   "fetched_at": "2026-12-26T16:28:12.696Z"
   },
   {
    "id": "sie-d5a232aec9",
@@ -506,7 +462,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215061813",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.415Z"
+   "fetched_at": "2026-12-26T16:28:12.697Z"
   },
   {
    "id": "sie-c73a2b3542",
@@ -528,7 +484,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159905",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.415Z"
+   "fetched_at": "2026-12-26T16:28:12.697Z"
   },
   {
    "id": "sie-f48e9aaeec",
@@ -550,7 +506,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179545849",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.415Z"
+   "fetched_at": "2026-12-26T16:28:12.697Z"
   },
   {
    "id": "sie-f92eb97b5c",
@@ -572,7 +528,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215061814",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.416Z"
+   "fetched_at": "2026-12-26T16:28:12.698Z"
   },
   {
    "id": "sie-a5433cee95",
@@ -594,7 +550,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159906",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.416Z"
+   "fetched_at": "2026-12-26T16:28:12.698Z"
   },
   {
    "id": "sie-044317cf0e",
@@ -616,7 +572,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179648159",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.416Z"
+   "fetched_at": "2026-12-26T16:28:12.698Z"
   },
   {
    "id": "sie-c14aeebaa9",
@@ -638,7 +594,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D214885734",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.416Z"
+   "fetched_at": "2026-12-26T16:28:12.698Z"
   },
   {
    "id": "sie-020a25a0c0",
@@ -682,7 +638,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215706966",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.416Z"
+   "fetched_at": "2026-12-26T16:28:12.699Z"
   },
   {
    "id": "sie-503aec3afa",
@@ -704,7 +660,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D212801729",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.416Z"
+   "fetched_at": "2026-12-26T16:28:12.699Z"
   },
   {
    "id": "sie-f09ca496b4",
@@ -726,7 +682,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215708765",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.416Z"
+   "fetched_at": "2026-12-26T16:28:12.699Z"
   },
   {
    "id": "sie-43c2086898",
@@ -748,7 +704,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215061815",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.417Z"
+   "fetched_at": "2026-12-26T16:28:12.700Z"
   },
   {
    "id": "nps-5626ecdac1",
@@ -792,7 +748,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215772715",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.417Z"
+   "fetched_at": "2026-12-26T16:28:12.700Z"
   },
   {
    "id": "sie-2188c9414b",
@@ -814,7 +770,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159907",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.417Z"
+   "fetched_at": "2026-12-26T16:28:12.700Z"
   },
   {
    "id": "sie-a26cd45805",
@@ -836,7 +792,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179650072",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.417Z"
+   "fetched_at": "2026-12-26T16:28:12.701Z"
   },
   {
    "id": "sie-0abc5e3097",
@@ -880,7 +836,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215706967",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.417Z"
+   "fetched_at": "2026-12-26T16:28:12.701Z"
   },
   {
    "id": "nps-126fee33e0",
@@ -902,7 +858,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:19.178Z"
+   "fetched_at": "2026-12-26T16:28:11.187Z"
   },
   {
    "id": "sie-fd4253b5e1",
@@ -924,7 +880,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215708766",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.417Z"
+   "fetched_at": "2026-12-26T16:28:12.702Z"
   },
   {
    "id": "nps-c8b3aab15e",
@@ -946,7 +902,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:19.182Z"
+   "fetched_at": "2026-12-26T16:28:11.195Z"
   },
   {
    "id": "nps-7b6fe34c4f",
@@ -968,7 +924,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:19.181Z"
+   "fetched_at": "2026-12-26T16:28:11.193Z"
   },
   {
    "id": "sie-7dd91daff7",
@@ -990,7 +946,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159908",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.417Z"
+   "fetched_at": "2026-12-26T16:28:12.702Z"
   },
   {
    "id": "sie-73c3143aff",
@@ -1012,7 +968,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179650478",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.418Z"
+   "fetched_at": "2026-12-26T16:28:12.702Z"
   },
   {
    "id": "nps-b75aaa0680",
@@ -1034,7 +990,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:19.178Z"
+   "fetched_at": "2026-12-26T16:28:11.187Z"
   },
   {
    "id": "sie-5a16e4db7a",
@@ -1056,7 +1012,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215602162",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.418Z"
+   "fetched_at": "2026-12-26T16:28:12.703Z"
   },
   {
    "id": "sie-354338f953",
@@ -1078,7 +1034,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215602243",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.418Z"
+   "fetched_at": "2026-12-26T16:28:12.703Z"
   },
   {
    "id": "sie-dc9f1f5224",
@@ -1100,7 +1056,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D214880780",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.418Z"
+   "fetched_at": "2026-12-26T16:28:12.703Z"
   },
   {
    "id": "sie-0dc2566e15",
@@ -1122,7 +1078,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207172275",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.418Z"
+   "fetched_at": "2026-12-26T16:28:12.704Z"
   },
   {
    "id": "sie-c49e63fe3e",
@@ -1144,7 +1100,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D213769016",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.418Z"
+   "fetched_at": "2026-12-26T16:28:12.704Z"
   },
   {
    "id": "sie-fb93f40f5f",
@@ -1166,7 +1122,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809367",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.419Z"
+   "fetched_at": "2026-12-26T16:28:12.705Z"
   },
   {
    "id": "sie-2e495b4051",
@@ -1188,7 +1144,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159909",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.419Z"
+   "fetched_at": "2026-12-26T16:28:12.706Z"
   },
   {
    "id": "sie-05f8110264",
@@ -1210,7 +1166,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179641383",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.419Z"
+   "fetched_at": "2026-12-26T16:28:12.707Z"
   },
   {
    "id": "sie-dbdae9f659",
@@ -1232,7 +1188,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215780867",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.419Z"
+   "fetched_at": "2026-12-26T16:28:12.706Z"
   },
   {
    "id": "sie-f70fa6b263",
@@ -1254,7 +1210,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207172276",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.419Z"
+   "fetched_at": "2026-12-26T16:28:12.707Z"
   },
   {
    "id": "sie-04917327b0",
@@ -1276,7 +1232,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159910",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.420Z"
+   "fetched_at": "2026-12-26T16:28:12.708Z"
   },
   {
    "id": "sie-cbfb2ee437",
@@ -1298,7 +1254,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179784481",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.420Z"
+   "fetched_at": "2026-12-26T16:28:12.708Z"
   },
   {
    "id": "sie-d5d09e92a6",
@@ -1320,7 +1276,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809377",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.420Z"
+   "fetched_at": "2026-12-26T16:28:12.708Z"
   },
   {
    "id": "sie-fe7cd55669",
@@ -1342,7 +1298,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809368",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.420Z"
+   "fetched_at": "2026-12-26T16:28:12.708Z"
   },
   {
    "id": "nps-6c64bddad4",
@@ -1364,7 +1320,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:19.183Z"
+   "fetched_at": "2026-12-26T16:28:11.196Z"
   },
   {
    "id": "sie-5bc9d2709e",
@@ -1386,7 +1342,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159911",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.421Z"
+   "fetched_at": "2026-12-26T16:28:12.709Z"
   },
   {
    "id": "sie-b71d1213cc",
@@ -1408,7 +1364,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179648160",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.421Z"
+   "fetched_at": "2026-12-26T16:28:12.709Z"
   },
   {
    "id": "sie-b429fc5396",
@@ -1430,7 +1386,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D182388261",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.421Z"
+   "fetched_at": "2026-12-26T16:28:12.710Z"
   },
   {
    "id": "sie-e92ef9f881",
@@ -1452,7 +1408,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207817559",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.421Z"
+   "fetched_at": "2026-12-26T16:28:12.710Z"
   },
   {
    "id": "sie-093e0d92bf",
@@ -1474,7 +1430,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D202310103",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.421Z"
+   "fetched_at": "2026-12-26T16:28:12.710Z"
   },
   {
    "id": "nps-ebefc32c3f",
@@ -1496,7 +1452,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:19.177Z"
+   "fetched_at": "2026-12-26T16:28:11.183Z"
   },
   {
    "id": "sie-7ebcc3406c",
@@ -1518,7 +1474,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D214078107",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.421Z"
+   "fetched_at": "2026-12-26T16:28:12.711Z"
   },
   {
    "id": "sie-763df991a0",
@@ -1540,7 +1496,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207172277",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.421Z"
+   "fetched_at": "2026-12-26T16:28:12.711Z"
   },
   {
    "id": "sie-db2e326684",
@@ -1584,7 +1540,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159912",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.422Z"
+   "fetched_at": "2026-12-26T16:28:12.712Z"
   },
   {
    "id": "sie-22ddcc95a2",
@@ -1606,7 +1562,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179650073",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.422Z"
+   "fetched_at": "2026-12-26T16:28:12.712Z"
   },
   {
    "id": "sie-9aeefaacb4",
@@ -1628,7 +1584,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215780869",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.422Z"
+   "fetched_at": "2026-12-26T16:28:12.712Z"
   },
   {
    "id": "nps-6890a73d5c",
@@ -1650,7 +1606,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:19.179Z"
+   "fetched_at": "2026-12-26T16:28:11.187Z"
   },
   {
    "id": "sie-e3498ad63b",
@@ -1672,7 +1628,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D214880806",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.422Z"
+   "fetched_at": "2026-12-26T16:28:12.712Z"
   },
   {
    "id": "sie-13323bfc8e",
@@ -1694,7 +1650,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215706765",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.422Z"
+   "fetched_at": "2026-12-26T16:28:12.713Z"
   },
   {
    "id": "nps-405fb7b85e",
@@ -1716,7 +1672,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:19.183Z"
+   "fetched_at": "2026-12-26T16:28:11.196Z"
   },
   {
    "id": "nps-b05d90eb5f",
@@ -1738,7 +1694,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:19.181Z"
+   "fetched_at": "2026-12-26T16:28:11.193Z"
   },
   {
    "id": "sie-d073ea3c0a",
@@ -1760,7 +1716,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159913",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.422Z"
+   "fetched_at": "2026-12-26T16:28:12.713Z"
   },
   {
    "id": "sie-1b7c5bf979",
@@ -1782,7 +1738,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179650479",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.422Z"
+   "fetched_at": "2026-12-26T16:28:12.714Z"
   },
   {
    "id": "nps-80a965ce17",
@@ -1804,7 +1760,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:19.179Z"
+   "fetched_at": "2026-12-26T16:28:11.188Z"
   },
   {
    "id": "sie-4428a323e7",
@@ -1826,7 +1782,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D193481005",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.423Z"
+   "fetched_at": "2026-12-26T16:28:12.714Z"
   },
   {
    "id": "sie-5dcf540990",
@@ -1848,7 +1804,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D214880783",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.423Z"
+   "fetched_at": "2026-12-26T16:28:12.714Z"
   },
   {
    "id": "sie-baacc0deb3",
@@ -1870,7 +1826,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D212420637",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.423Z"
+   "fetched_at": "2026-12-26T16:28:12.715Z"
   },
   {
    "id": "sie-3489dd5be7",
@@ -1892,7 +1848,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D213769021",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.423Z"
+   "fetched_at": "2026-12-26T16:28:12.715Z"
   },
   {
    "id": "sie-1e8a9c97a1",
@@ -1914,7 +1870,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809369",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.423Z"
+   "fetched_at": "2026-12-26T16:28:12.716Z"
   },
   {
    "id": "sie-4cf6b3ce04",
@@ -1936,7 +1892,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159914",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.424Z"
+   "fetched_at": "2026-12-26T16:28:12.717Z"
   },
   {
    "id": "sie-b8646d003c",
@@ -1958,7 +1914,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179998133",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.424Z"
+   "fetched_at": "2026-12-26T16:28:12.717Z"
   },
   {
    "id": "sie-0873457534",
@@ -1980,7 +1936,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D212420638",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.425Z"
+   "fetched_at": "2026-12-26T16:28:12.718Z"
   },
   {
    "id": "sie-b428101e35",
@@ -2002,7 +1958,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159915",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.425Z"
+   "fetched_at": "2026-12-26T16:28:12.718Z"
   },
   {
    "id": "sie-7eb858b4b0",
@@ -2024,7 +1980,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179784482",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.425Z"
+   "fetched_at": "2026-12-26T16:28:12.718Z"
   },
   {
    "id": "sie-3322b96520",
@@ -2046,7 +2002,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809378",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.425Z"
+   "fetched_at": "2026-12-26T16:28:12.719Z"
   },
   {
    "id": "sie-908217ebfe",
@@ -2068,7 +2024,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809370",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.425Z"
+   "fetched_at": "2026-12-26T16:28:12.719Z"
   },
   {
    "id": "nps-33ac6a5600",
@@ -2090,7 +2046,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:19.183Z"
+   "fetched_at": "2026-12-26T16:28:11.197Z"
   },
   {
    "id": "sie-43349c874e",
@@ -2112,7 +2068,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159916",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.426Z"
+   "fetched_at": "2026-12-26T16:28:12.720Z"
   },
   {
    "id": "sie-fb6424c195",
@@ -2134,7 +2090,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180003358",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.426Z"
+   "fetched_at": "2026-12-26T16:28:12.720Z"
   },
   {
    "id": "sie-92dca5f0d1",
@@ -2156,7 +2112,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D182388262",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.426Z"
+   "fetched_at": "2026-12-26T16:28:12.720Z"
   },
   {
    "id": "sie-c2e097f2f0",
@@ -2178,7 +2134,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207817560",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.426Z"
+   "fetched_at": "2026-12-26T16:28:12.721Z"
   },
   {
    "id": "sie-d30e2652bf",
@@ -2222,7 +2178,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215706968",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.426Z"
+   "fetched_at": "2026-12-26T16:28:12.721Z"
   },
   {
    "id": "sie-d8192c9392",
@@ -2244,7 +2200,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215708767",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.426Z"
+   "fetched_at": "2026-12-26T16:28:12.722Z"
   },
   {
    "id": "nps-ca14418bdd",
@@ -2266,7 +2222,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:19.177Z"
+   "fetched_at": "2026-12-26T16:28:11.184Z"
   },
   {
    "id": "sie-937a87e0bf",
@@ -2288,7 +2244,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D212420639",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.427Z"
+   "fetched_at": "2026-12-26T16:28:12.722Z"
   },
   {
    "id": "sie-d0b66db715",
@@ -2310,7 +2266,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159917",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.427Z"
+   "fetched_at": "2026-12-26T16:28:12.723Z"
   },
   {
    "id": "sie-5c36f7df7e",
@@ -2332,7 +2288,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180004918",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.427Z"
+   "fetched_at": "2026-12-26T16:28:12.723Z"
   },
   {
    "id": "sie-6a4f1dca54",
@@ -2354,7 +2310,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215780870",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.427Z"
+   "fetched_at": "2026-12-26T16:28:12.722Z"
   },
   {
    "id": "sie-deec9cb945",
@@ -2376,7 +2332,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215706969",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.427Z"
+   "fetched_at": "2026-12-26T16:28:12.723Z"
   },
   {
    "id": "sie-c162fad171",
@@ -2420,7 +2376,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215336796",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.427Z"
+   "fetched_at": "2026-12-26T16:28:12.724Z"
   },
   {
    "id": "nps-8dc19c88e2",
@@ -2442,7 +2398,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:19.179Z"
+   "fetched_at": "2026-12-26T16:28:11.188Z"
   },
   {
    "id": "sie-d6bccab1e7",
@@ -2464,7 +2420,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D214880808",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.427Z"
+   "fetched_at": "2026-12-26T16:28:12.724Z"
   },
   {
    "id": "sie-01b6dd11c0",
@@ -2486,7 +2442,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215391140",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.428Z"
+   "fetched_at": "2026-12-26T16:28:12.724Z"
   },
   {
    "id": "sie-877234d9d7",
@@ -2508,7 +2464,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215708768",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.428Z"
+   "fetched_at": "2026-12-26T16:28:12.725Z"
   },
   {
    "id": "nps-1c2e6039e6",
@@ -2530,7 +2486,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:19.181Z"
+   "fetched_at": "2026-12-26T16:28:11.193Z"
   },
   {
    "id": "sie-f7c3c085ef",
@@ -2552,7 +2508,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159918",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.428Z"
+   "fetched_at": "2026-12-26T16:28:12.725Z"
   },
   {
    "id": "sie-c4fe77ae56",
@@ -2574,7 +2530,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180005259",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.428Z"
+   "fetched_at": "2026-12-26T16:28:12.725Z"
   },
   {
    "id": "nps-8149a5d69a",
@@ -2596,7 +2552,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:19.179Z"
+   "fetched_at": "2026-12-26T16:28:11.188Z"
   },
   {
    "id": "sie-367190e441",
@@ -2618,7 +2574,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215958029",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.429Z"
+   "fetched_at": "2026-12-26T16:28:12.727Z"
   },
   {
    "id": "sie-13b08769d2",
@@ -2640,7 +2596,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207172296",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.429Z"
+   "fetched_at": "2026-12-26T16:28:12.727Z"
   },
   {
    "id": "sie-5ba871a8d4",
@@ -2662,7 +2618,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D213769081",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.429Z"
+   "fetched_at": "2026-12-26T16:28:12.727Z"
   },
   {
    "id": "sie-2d238a05a3",
@@ -2684,7 +2640,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809371",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.429Z"
+   "fetched_at": "2026-12-26T16:28:12.728Z"
   },
   {
    "id": "sie-596b6cae68",
@@ -2706,7 +2662,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159919",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.430Z"
+   "fetched_at": "2026-12-26T16:28:12.728Z"
   },
   {
    "id": "sie-b8a797f019",
@@ -2728,7 +2684,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179998134",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.430Z"
+   "fetched_at": "2026-12-26T16:28:12.729Z"
   },
   {
    "id": "sie-2744c965ac",
@@ -2750,7 +2706,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D206232389",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.430Z"
+   "fetched_at": "2026-12-26T16:28:12.729Z"
   },
   {
    "id": "sie-096ddd3e0f",
@@ -2772,7 +2728,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207172297",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.430Z"
+   "fetched_at": "2026-12-26T16:28:12.729Z"
   },
   {
    "id": "sie-afce0f3e30",
@@ -2794,7 +2750,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159920",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.430Z"
+   "fetched_at": "2026-12-26T16:28:12.730Z"
   },
   {
    "id": "sie-f56a8e5498",
@@ -2816,7 +2772,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180201731",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.430Z"
+   "fetched_at": "2026-12-26T16:28:12.730Z"
   },
   {
    "id": "sie-656bd6f978",
@@ -2838,7 +2794,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809379",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.430Z"
+   "fetched_at": "2026-12-26T16:28:12.730Z"
   },
   {
    "id": "sie-e8a49ab29b",
@@ -2860,7 +2816,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809372",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.431Z"
+   "fetched_at": "2026-12-26T16:28:12.730Z"
   },
   {
    "id": "nps-103442060b",
@@ -2882,7 +2838,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:19.183Z"
+   "fetched_at": "2026-12-26T16:28:11.197Z"
   },
   {
    "id": "sie-892190898c",
@@ -2904,7 +2860,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159921",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.431Z"
+   "fetched_at": "2026-12-26T16:28:12.731Z"
   },
   {
    "id": "sie-b3e5c1c9d3",
@@ -2926,7 +2882,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180003359",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.431Z"
+   "fetched_at": "2026-12-26T16:28:12.731Z"
   },
   {
    "id": "sie-8f39afd601",
@@ -2948,7 +2904,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D182388263",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.431Z"
+   "fetched_at": "2026-12-26T16:28:12.731Z"
   },
   {
    "id": "sie-2a92210d34",
@@ -2970,7 +2926,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207817561",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.431Z"
+   "fetched_at": "2026-12-26T16:28:12.732Z"
   },
   {
    "id": "nps-c4eb306966",
@@ -2992,7 +2948,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:19.177Z"
+   "fetched_at": "2026-12-26T16:28:11.184Z"
   },
   {
    "id": "sie-c48f0298bb",
@@ -3014,7 +2970,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207172298",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.431Z"
+   "fetched_at": "2026-12-26T16:28:12.732Z"
   },
   {
    "id": "sie-6c3d9a97ea",
@@ -3036,7 +2992,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159922",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.432Z"
+   "fetched_at": "2026-12-26T16:28:12.733Z"
   },
   {
    "id": "sie-9930b64586",
@@ -3058,7 +3014,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180004919",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.432Z"
+   "fetched_at": "2026-12-26T16:28:12.733Z"
   },
   {
    "id": "sie-be3781bf9d",
@@ -3080,7 +3036,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215975926",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.431Z"
+   "fetched_at": "2026-12-26T16:28:12.733Z"
   },
   {
    "id": "nps-36c3ffb8d9",
@@ -3102,7 +3058,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:19.179Z"
+   "fetched_at": "2026-12-26T16:28:11.189Z"
   },
   {
    "id": "sie-155c0d0701",
@@ -3124,7 +3080,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D214880810",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.432Z"
+   "fetched_at": "2026-12-26T16:28:12.733Z"
   },
   {
    "id": "nps-4595c3a62c",
@@ -3146,7 +3102,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:19.183Z"
+   "fetched_at": "2026-12-26T16:28:11.198Z"
   },
   {
    "id": "nps-20b2c9ffc7",
@@ -3168,7 +3124,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:19.181Z"
+   "fetched_at": "2026-12-26T16:28:11.193Z"
   },
   {
    "id": "sie-3244b5d569",
@@ -3190,7 +3146,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159923",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.432Z"
+   "fetched_at": "2026-12-26T16:28:12.734Z"
   },
   {
    "id": "sie-893e0b8b19",
@@ -3212,7 +3168,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180005260",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.432Z"
+   "fetched_at": "2026-12-26T16:28:12.734Z"
   },
   {
    "id": "nps-ab87d69f29",
@@ -3234,7 +3190,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:19.179Z"
+   "fetched_at": "2026-12-26T16:28:11.189Z"
   },
   {
    "id": "sie-a85344fdc6",
@@ -3256,7 +3212,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215336866",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.432Z"
+   "fetched_at": "2026-12-26T16:28:12.735Z"
   },
   {
    "id": "sie-a679084840",
@@ -3278,7 +3234,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D193481006",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.433Z"
+   "fetched_at": "2026-12-26T16:28:12.735Z"
   },
   {
    "id": "sie-3a3f176c3a",
@@ -3300,7 +3256,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D214880785",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.433Z"
+   "fetched_at": "2026-12-26T16:28:12.735Z"
   },
   {
    "id": "sie-84dfc01221",
@@ -3322,7 +3278,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207172372",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.433Z"
+   "fetched_at": "2026-12-26T16:28:12.736Z"
   },
   {
    "id": "sie-8304803d2f",
@@ -3344,7 +3300,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D213769085",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.433Z"
+   "fetched_at": "2026-12-26T16:28:12.736Z"
   },
   {
    "id": "sie-3371725442",
@@ -3366,7 +3322,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809373",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.433Z"
+   "fetched_at": "2026-12-26T16:28:12.737Z"
   },
   {
    "id": "sie-aab4fa50c2",
@@ -3388,7 +3344,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159924",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.433Z"
+   "fetched_at": "2026-12-26T16:28:12.737Z"
   },
   {
    "id": "sie-cf71f2f7f8",
@@ -3410,7 +3366,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180493176",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.434Z"
+   "fetched_at": "2026-12-26T16:28:12.738Z"
   },
   {
    "id": "sie-6402f25fa6",
@@ -3432,7 +3388,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215780871",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.433Z"
+   "fetched_at": "2026-12-26T16:28:12.737Z"
   },
   {
    "id": "sie-6e18bdc7f9",
@@ -3454,7 +3410,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D214477493",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.434Z"
+   "fetched_at": "2026-12-26T16:28:12.738Z"
   },
   {
    "id": "sie-6f3f4fe840",
@@ -3476,7 +3432,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207172373",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.434Z"
+   "fetched_at": "2026-12-26T16:28:12.738Z"
   },
   {
    "id": "sie-9681f1b724",
@@ -3498,7 +3454,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159925",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.434Z"
+   "fetched_at": "2026-12-26T16:28:12.739Z"
   },
   {
    "id": "sie-2d61dedf2e",
@@ -3520,7 +3476,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180201732",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.434Z"
+   "fetched_at": "2026-12-26T16:28:12.739Z"
   },
   {
    "id": "sie-20cfd02b57",
@@ -3542,7 +3498,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809380",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.434Z"
+   "fetched_at": "2026-12-26T16:28:12.739Z"
   },
   {
    "id": "sie-13dccf2303",
@@ -3564,7 +3520,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809374",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.434Z"
+   "fetched_at": "2026-12-26T16:28:12.739Z"
   },
   {
    "id": "sie-4cd1cc1512",
@@ -3586,7 +3542,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215222748",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.435Z"
+   "fetched_at": "2026-12-26T16:28:12.740Z"
   },
   {
    "id": "sie-5d5e072d74",
@@ -3608,7 +3564,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159926",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.435Z"
+   "fetched_at": "2026-12-26T16:28:12.740Z"
   },
   {
    "id": "sie-efdd834080",
@@ -3630,7 +3586,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180497950",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.435Z"
+   "fetched_at": "2026-12-26T16:28:12.740Z"
   },
   {
    "id": "sie-ab4312d9fb",
@@ -3652,7 +3608,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D182388264",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.435Z"
+   "fetched_at": "2026-12-26T16:28:12.741Z"
   },
   {
    "id": "sie-19c44b99d3",
@@ -3674,7 +3630,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207817562",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.435Z"
+   "fetched_at": "2026-12-26T16:28:12.741Z"
   },
   {
    "id": "sie-188ac31cc4",
@@ -3718,7 +3674,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215706970",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.435Z"
+   "fetched_at": "2026-12-26T16:28:12.741Z"
   },
   {
    "id": "sie-c9a017d4b8",
@@ -3740,7 +3696,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215708769",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.436Z"
+   "fetched_at": "2026-12-26T16:28:12.742Z"
   },
   {
    "id": "nps-f948a96cb2",
@@ -3762,7 +3718,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:19.177Z"
+   "fetched_at": "2026-12-26T16:28:11.184Z"
   },
   {
    "id": "sie-3c7ca5d820",
@@ -3784,7 +3740,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207172374",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.436Z"
+   "fetched_at": "2026-12-26T16:28:12.742Z"
   },
   {
    "id": "sie-874e9607be",
@@ -3806,7 +3762,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159927",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.436Z"
+   "fetched_at": "2026-12-26T16:28:12.743Z"
   },
   {
    "id": "sie-3e606804bc",
@@ -3828,7 +3784,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180498609",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.436Z"
+   "fetched_at": "2026-12-26T16:28:12.743Z"
   },
   {
    "id": "sie-b2a055d2f2",
@@ -3872,7 +3828,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215706971",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.436Z"
+   "fetched_at": "2026-12-26T16:28:12.743Z"
   },
   {
    "id": "nps-c24b46d5bb",
@@ -3894,7 +3850,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:19.180Z"
+   "fetched_at": "2026-12-26T16:28:11.189Z"
   },
   {
    "id": "sie-f27c095351",
@@ -3916,7 +3872,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D214880812",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.436Z"
+   "fetched_at": "2026-12-26T16:28:12.744Z"
   },
   {
    "id": "sie-97cc7a5733",
@@ -3938,7 +3894,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215708770",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.437Z"
+   "fetched_at": "2026-12-26T16:28:12.744Z"
   },
   {
    "id": "nps-05f1b81653",
@@ -3960,7 +3916,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:19.182Z"
+   "fetched_at": "2026-12-26T16:28:11.194Z"
   },
   {
    "id": "sie-2aabfe9953",
@@ -3982,7 +3938,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159928",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.437Z"
+   "fetched_at": "2026-12-26T16:28:12.745Z"
   },
   {
    "id": "sie-3dd66366dd",
@@ -4004,7 +3960,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180500265",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.437Z"
+   "fetched_at": "2026-12-26T16:28:12.745Z"
   },
   {
    "id": "nps-b9707aba1e",
@@ -4026,7 +3982,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:19.180Z"
+   "fetched_at": "2026-12-26T16:28:11.189Z"
   },
   {
    "id": "sie-574f990c4d",
@@ -4048,7 +4004,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D214880788",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.437Z"
+   "fetched_at": "2026-12-26T16:28:12.745Z"
   },
   {
    "id": "sie-a0e116354c",
@@ -4070,7 +4026,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207172382",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.437Z"
+   "fetched_at": "2026-12-26T16:28:12.746Z"
   },
   {
    "id": "sie-f5ba1cc8c4",
@@ -4092,7 +4048,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809396",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.437Z"
+   "fetched_at": "2026-12-26T16:28:12.746Z"
   },
   {
    "id": "sie-419c2458fa",
@@ -4114,7 +4070,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159929",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.438Z"
+   "fetched_at": "2026-12-26T16:28:12.747Z"
   },
   {
    "id": "sie-853ad6ee57",
@@ -4136,7 +4092,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180493177",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.438Z"
+   "fetched_at": "2026-12-26T16:28:12.747Z"
   },
   {
    "id": "sie-d47e940621",
@@ -4158,7 +4114,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207172383",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.438Z"
+   "fetched_at": "2026-12-26T16:28:12.748Z"
   },
   {
    "id": "sie-119d566917",
@@ -4180,7 +4136,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159930",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.438Z"
+   "fetched_at": "2026-12-26T16:28:12.748Z"
   },
   {
    "id": "sie-d70156348c",
@@ -4202,7 +4158,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180718574",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.438Z"
+   "fetched_at": "2026-12-26T16:28:12.748Z"
   },
   {
    "id": "sie-a924b643da",
@@ -4224,7 +4180,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809409",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.439Z"
+   "fetched_at": "2026-12-26T16:28:12.749Z"
   },
   {
    "id": "sie-f20637ed33",
@@ -4246,7 +4202,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809397",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.439Z"
+   "fetched_at": "2026-12-26T16:28:12.749Z"
   },
   {
    "id": "sie-29827d587e",
@@ -4268,7 +4224,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159931",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.439Z"
+   "fetched_at": "2026-12-26T16:28:12.750Z"
   },
   {
    "id": "sie-4a5bc1f309",
@@ -4290,7 +4246,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180497951",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.439Z"
+   "fetched_at": "2026-12-26T16:28:12.750Z"
   },
   {
    "id": "sie-973648a832",
@@ -4312,7 +4268,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D182388265",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.439Z"
+   "fetched_at": "2026-12-26T16:28:12.750Z"
   },
   {
    "id": "sie-34a4ff879b",
@@ -4334,7 +4290,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207817563",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.439Z"
+   "fetched_at": "2026-12-26T16:28:12.751Z"
   },
   {
    "id": "sie-f6dddc096e",
@@ -4356,7 +4312,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D202310391",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.440Z"
+   "fetched_at": "2026-12-26T16:28:12.751Z"
   },
   {
    "id": "nps-7b522a9ef3",
@@ -4378,7 +4334,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:19.177Z"
+   "fetched_at": "2026-12-26T16:28:11.185Z"
   },
   {
    "id": "sie-c42f254509",
@@ -4400,7 +4356,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215341020",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.440Z"
+   "fetched_at": "2026-12-26T16:28:12.751Z"
   },
   {
    "id": "sie-2b9542e5c6",
@@ -4422,7 +4378,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207172384",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.440Z"
+   "fetched_at": "2026-12-26T16:28:12.752Z"
   },
   {
    "id": "sie-6ce437eb5b",
@@ -4444,7 +4400,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159932",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.440Z"
+   "fetched_at": "2026-12-26T16:28:12.752Z"
   },
   {
    "id": "sie-544150cbe8",
@@ -4466,7 +4422,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180498610",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.440Z"
+   "fetched_at": "2026-12-26T16:28:12.752Z"
   },
   {
    "id": "nps-ae52fd054a",
@@ -4488,7 +4444,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:19.180Z"
+   "fetched_at": "2026-12-26T16:28:11.190Z"
   },
   {
    "id": "sie-444c389c26",
@@ -4510,7 +4466,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215164010",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.440Z"
+   "fetched_at": "2026-12-26T16:28:12.753Z"
   },
   {
    "id": "sie-fdfb168fe4",
@@ -4532,7 +4488,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D214880814",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.440Z"
+   "fetched_at": "2026-12-26T16:28:12.753Z"
   },
   {
    "id": "nps-794680d75e",
@@ -4554,7 +4510,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:19.182Z"
+   "fetched_at": "2026-12-26T16:28:11.194Z"
   },
   {
    "id": "sie-421d4430fa",
@@ -4576,7 +4532,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159933",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.441Z"
+   "fetched_at": "2026-12-26T16:28:12.754Z"
   },
   {
    "id": "sie-d29c10fcae",
@@ -4598,7 +4554,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180500266",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.441Z"
+   "fetched_at": "2026-12-26T16:28:12.754Z"
   },
   {
    "id": "nps-6c2188dac7",
@@ -4620,7 +4576,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:19.180Z"
+   "fetched_at": "2026-12-26T16:28:11.190Z"
   },
   {
    "id": "sie-8d83e107c4",
@@ -4642,7 +4598,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D193481007",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.441Z"
+   "fetched_at": "2026-12-26T16:28:12.755Z"
   },
   {
    "id": "sie-8847124bce",
@@ -4664,7 +4620,73 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D214880790",
    "status": "draft",
-   "fetched_at": "2026-12-25T17:15:20.441Z"
+   "fetched_at": "2026-12-26T16:28:12.755Z"
+  },
+  {
+   "id": "sie-98591651c9",
+   "source": "smithsonian-events",
+   "title": "Little Critters: Nature Play at the Bird House (Great Backyard Bird Count)",
+   "desc": "Calling all budding birders! &#160; Join us for the Backyard Bird Count with creative, drop-in play at the Zoo as we learn about birds of all types and practice our birding skills. Little Critters: Nature Play is designed for ages 0-5 and their caregivers and families. Activities are designed with early learners in mind, but all ages are welcome. Parents and guardians must remain with their childr",
+   "start": "2027-02-09T09:30:00-05:00",
+   "end": "2027-02-09T13:30:00-05:00",
+   "venue": {
+    "name": "National Zoo",
+    "address": null,
+    "lat": null,
+    "lon": null
+   },
+   "age_min_m": 0,
+   "age_max_m": 60,
+   "cost": "free",
+   "setting": "out",
+   "weather": "unknown",
+   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207172390",
+   "status": "draft",
+   "fetched_at": "2026-12-26T16:28:12.756Z"
+  },
+  {
+   "id": "sie-b15ad20384",
+   "source": "smithsonian-events",
+   "title": "Play Date at NMNH: Backyard Bird Count!",
+   "desc": "Join us on Tuesdays&#160;for&#160;special family play dates with museum educators! This Tuesday we invite you to join us to celebrate birds! Together through play and art-making, families will engage in different ways to observe and record their own observations of birds they see outside (or even inside) the museum as well as learn about the Backyard Bird Count event happening February 12-15 all a",
+   "start": "2027-02-09T10:30:00-05:00",
+   "end": "2027-02-09T12:00:00-05:00",
+   "venue": {
+    "name": "Natural History Museum",
+    "address": null,
+    "lat": null,
+    "lon": null
+   },
+   "age_min_m": 0,
+   "age_max_m": null,
+   "cost": "free",
+   "setting": "out",
+   "weather": "unknown",
+   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D213769089",
+   "status": "draft",
+   "fetched_at": "2026-12-26T16:28:12.756Z"
+  },
+  {
+   "id": "sie-c6defe5e96",
+   "source": "smithsonian-events",
+   "title": "Flights of Fancy Story Time: Sally's Great Balloon Adventure by Stephen Huneck",
+   "desc": "Join us to hear the story of Sally, the dog who follows her nose to accidentally fly a hot air balloon. Learn about how hot air balloons work and the stay to make a model hot air balloon that can take your toys for a ride. Takes place at the Steven F. Udvar-Hazy Center each Tuesday and Thursday at 11:00 am. These programs are made possible through the generous support of the Conrad N. Hilton Found",
+   "start": "2027-02-09T11:00:00-05:00",
+   "end": "2027-02-09T12:00:00-05:00",
+   "venue": {
+    "name": "Air and Space Museum Udvar-Hazy Center",
+    "address": null,
+    "lat": null,
+    "lon": null
+   },
+   "age_min_m": null,
+   "age_max_m": null,
+   "cost": "free",
+   "setting": "out",
+   "weather": "unknown",
+   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809398",
+   "status": "draft",
+   "fetched_at": "2026-12-26T16:28:12.756Z"
   }
  ]
 }
