@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T18:07:11.460Z",
- "count": 214,
+ "generated": "2026-12-30T22:19:54.683Z",
+ "count": 234,
  "happenings": [
   {
    "id": "sie-de2a4767d3",
@@ -22,7 +22,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D204485228",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.373Z"
+   "fetched_at": "2026-12-30T22:19:54.591Z"
   },
   {
    "id": "sie-9f73e0a2d3",
@@ -44,95 +44,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D205645689",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.374Z"
-  },
-  {
-   "id": "sie-476d71b57a",
-   "source": "smithsonian-events",
-   "title": "Kwanzaa at ACM: Ujima - The Meaning of Kwanzaa & Storytelling",
-   "desc": "12&#8212;1pm &#8226; The Meaning of Kwanzaa & Ujima Storytelling Join griot and master storyteller The Honorable Baba-C and explore this celebration of African heritage, culture, family, and community, with a special focus on Ujima&#8212;Collective Work and Responsibility . Through engaging stories, discover how working together, caring for one another, and sharing responsibility can strengthen ou",
-   "start": "2026-12-28T12:00:00-05:00",
-   "end": "2026-12-28T14:00:00-05:00",
-   "venue": {
-    "name": "Anacostia Community Museum",
-    "address": null,
-    "lat": null,
-    "lon": null
-   },
-   "age_min_m": null,
-   "age_max_m": null,
-   "cost": "free",
-   "setting": "out",
-   "weather": "unknown",
-   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D212801687",
-   "status": "draft",
-   "fetched_at": "2026-12-28T20:51:39.688Z"
-  },
-  {
-   "id": "sie-fb849654a4",
-   "source": "smithsonian-events",
-   "title": "Guided Tour Experience",
-   "desc": "Continue your Kwanzaa celebration at the Smithsonian&#8217;s Anacostia Community Museum with a guided tour led by an ACM Museum Educator. Explore our exhibition, We Make History , and discover the powerful stories of local changemakers, community leaders, and everyday people who have shaped our shared history. Offered daily following our Kwanzaa programming from December 26 through January 1, this",
-   "start": "2026-12-28T14:00:00-05:00",
-   "end": "2026-12-28T15:00:00-05:00",
-   "venue": {
-    "name": "Anacostia Community Museum",
-    "address": null,
-    "lat": null,
-    "lon": null
-   },
-   "age_min_m": 0,
-   "age_max_m": null,
-   "cost": "free",
-   "setting": "out",
-   "weather": "unknown",
-   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215061811",
-   "status": "draft",
-   "fetched_at": "2026-12-28T20:51:39.688Z"
-  },
-  {
-   "id": "sie-00a507978e",
-   "source": "smithsonian-events",
-   "title": "Flights of Fancy Story Time: The Blanket Where Violet Sits by Allan Wolf",
-   "desc": "Join this reading of a book about a family that observes the sky together. &#160;What an amazing and awe-inspiring Universe we live in! After the story make a play telescope that you can use to look up at the objects in our Museum or the night sky. Takes place at the Steven F. Udvar-Hazy Center each Tuesday and Thursday at 11:00 am. These programs are made possible through the generous support of ",
-   "start": "2026-12-29T11:00:00-05:00",
-   "end": "2026-12-29T12:00:00-05:00",
-   "venue": {
-    "name": "Air and Space Museum Udvar-Hazy Center",
-    "address": null,
-    "lat": null,
-    "lon": null
-   },
-   "age_min_m": null,
-   "age_max_m": null,
-   "cost": "free",
-   "setting": "out",
-   "weather": "unknown",
-   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211806315",
-   "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.374Z"
-  },
-  {
-   "id": "sie-7ea8010257",
-   "source": "smithsonian-events",
-   "title": "Guided Tour Experience",
-   "desc": "Continue your Kwanzaa celebration at the Smithsonian&#8217;s Anacostia Community Museum with a guided tour led by an ACM Museum Educator. Explore our exhibition, We Make History , and discover the powerful stories of local changemakers, community leaders, and everyday people who have shaped our shared history. Offered daily following our Kwanzaa programming from December 26 through January 1, this",
-   "start": "2026-12-29T14:00:00-05:00",
-   "end": "2026-12-29T15:00:00-05:00",
-   "venue": {
-    "name": "Anacostia Community Museum",
-    "address": null,
-    "lat": null,
-    "lon": null
-   },
-   "age_min_m": 0,
-   "age_max_m": null,
-   "cost": "free",
-   "setting": "out",
-   "weather": "unknown",
-   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215061812",
-   "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.375Z"
+   "fetched_at": "2026-12-30T22:19:54.592Z"
   },
   {
    "id": "sie-6c493c3c2e",
@@ -154,12 +66,12 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159904",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.375Z"
+   "fetched_at": "2026-12-30T22:19:54.592Z"
   },
   {
    "id": "sie-6e2da3aa70",
    "source": "smithsonian-events",
-   "title": "CANCELLED - Wonderplace",
+   "title": "Wonderplace",
    "desc": "This learning space designed especially for children ages six and under combines age appropriate activities with museum collections and touchable objects to provide a gateway to history and a place to exercise curiosity for the youngest historians. &#160; Admission to Wonderplace is on a first come, first-served basis. At busy times, we may use FREE, timed tickets to minimize wait time if needed. ",
    "start": "2026-12-30T10:00:00-05:00",
    "end": "2026-12-30T16:00:00-05:00",
@@ -176,7 +88,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179641382",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.375Z"
+   "fetched_at": "2026-12-30T22:19:54.592Z"
   },
   {
    "id": "sie-d5a232aec9",
@@ -198,7 +110,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215061813",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.376Z"
+   "fetched_at": "2026-12-30T22:19:54.593Z"
   },
   {
    "id": "sie-c73a2b3542",
@@ -220,12 +132,12 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159905",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.376Z"
+   "fetched_at": "2026-12-30T22:19:54.593Z"
   },
   {
    "id": "sie-f48e9aaeec",
    "source": "smithsonian-events",
-   "title": "CANCELLED - Wonderplace",
+   "title": "Wonderplace",
    "desc": "This learning space designed especially for children ages six and under combines age appropriate activities with museum collections and touchable objects to provide a gateway to history and a place to exercise curiosity for the youngest historians. &#160; Admission to Wonderplace is on a first come, first-served basis. At busy times, we may use FREE, timed tickets to minimize wait time if needed. ",
    "start": "2026-12-31T10:00:00-05:00",
    "end": "2026-12-31T16:00:00-05:00",
@@ -242,7 +154,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179545849",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.376Z"
+   "fetched_at": "2026-12-30T22:19:54.593Z"
   },
   {
    "id": "sie-f92eb97b5c",
@@ -264,7 +176,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215061814",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.376Z"
+   "fetched_at": "2026-12-30T22:19:54.594Z"
   },
   {
    "id": "sie-a5433cee95",
@@ -286,7 +198,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159906",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.377Z"
+   "fetched_at": "2026-12-30T22:19:54.594Z"
   },
   {
    "id": "sie-044317cf0e",
@@ -308,7 +220,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179648159",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.377Z"
+   "fetched_at": "2026-12-30T22:19:54.594Z"
   },
   {
    "id": "sie-c14aeebaa9",
@@ -330,7 +242,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D214885734",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.376Z"
+   "fetched_at": "2026-12-30T22:19:54.594Z"
   },
   {
    "id": "sie-020a25a0c0",
@@ -396,7 +308,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D212801729",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.377Z"
+   "fetched_at": "2026-12-30T22:19:54.594Z"
   },
   {
    "id": "sie-f09ca496b4",
@@ -440,7 +352,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215061815",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.377Z"
+   "fetched_at": "2026-12-30T22:19:54.595Z"
   },
   {
    "id": "nps-5626ecdac1",
@@ -484,7 +396,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215772715",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.378Z"
+   "fetched_at": "2026-12-30T22:19:54.595Z"
   },
   {
    "id": "sie-2188c9414b",
@@ -506,7 +418,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159907",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.378Z"
+   "fetched_at": "2026-12-30T22:19:54.595Z"
   },
   {
    "id": "sie-a26cd45805",
@@ -528,7 +440,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179650072",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.378Z"
+   "fetched_at": "2026-12-30T22:19:54.595Z"
   },
   {
    "id": "sie-0abc5e3097",
@@ -594,7 +506,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:10.522Z"
+   "fetched_at": "2026-12-30T22:19:53.039Z"
   },
   {
    "id": "sie-fd4253b5e1",
@@ -638,7 +550,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:10.526Z"
+   "fetched_at": "2026-12-30T22:19:53.044Z"
   },
   {
    "id": "nps-7b6fe34c4f",
@@ -660,7 +572,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:10.524Z"
+   "fetched_at": "2026-12-30T22:19:53.042Z"
   },
   {
    "id": "sie-7dd91daff7",
@@ -682,7 +594,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159908",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.379Z"
+   "fetched_at": "2026-12-30T22:19:54.596Z"
   },
   {
    "id": "sie-73c3143aff",
@@ -704,7 +616,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179650478",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.379Z"
+   "fetched_at": "2026-12-30T22:19:54.596Z"
   },
   {
    "id": "nps-b75aaa0680",
@@ -726,7 +638,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:10.522Z"
+   "fetched_at": "2026-12-30T22:19:53.039Z"
   },
   {
    "id": "sie-5a16e4db7a",
@@ -748,7 +660,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215602162",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.379Z"
+   "fetched_at": "2026-12-30T22:19:54.596Z"
   },
   {
    "id": "sie-354338f953",
@@ -770,7 +682,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215602243",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.379Z"
+   "fetched_at": "2026-12-30T22:19:54.596Z"
   },
   {
    "id": "sie-dc9f1f5224",
@@ -792,7 +704,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D214880780",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.380Z"
+   "fetched_at": "2026-12-30T22:19:54.596Z"
   },
   {
    "id": "sie-0dc2566e15",
@@ -814,7 +726,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207172275",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.380Z"
+   "fetched_at": "2026-12-30T22:19:54.597Z"
   },
   {
    "id": "sie-c49e63fe3e",
@@ -836,7 +748,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D213769016",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.380Z"
+   "fetched_at": "2026-12-30T22:19:54.597Z"
   },
   {
    "id": "sie-fb93f40f5f",
@@ -858,7 +770,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809367",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.380Z"
+   "fetched_at": "2026-12-30T22:19:54.597Z"
   },
   {
    "id": "sie-2e495b4051",
@@ -880,12 +792,12 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159909",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.381Z"
+   "fetched_at": "2026-12-30T22:19:54.598Z"
   },
   {
    "id": "sie-05f8110264",
    "source": "smithsonian-events",
-   "title": "CANCELLED - Wonderplace",
+   "title": "Wonderplace",
    "desc": "This learning space designed especially for children ages six and under combines age appropriate activities with museum collections and touchable objects to provide a gateway to history and a place to exercise curiosity for the youngest historians. &#160; Admission to Wonderplace is on a first come, first-served basis. At busy times, we may use FREE, timed tickets to minimize wait time if needed. ",
    "start": "2027-01-06T10:00:00-05:00",
    "end": "2027-01-06T16:00:00-05:00",
@@ -902,7 +814,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179641383",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.381Z"
+   "fetched_at": "2026-12-30T22:19:54.598Z"
   },
   {
    "id": "sie-dbdae9f659",
@@ -924,7 +836,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215780867",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.381Z"
+   "fetched_at": "2026-12-30T22:19:54.598Z"
   },
   {
    "id": "sie-f70fa6b263",
@@ -946,7 +858,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207172276",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.381Z"
+   "fetched_at": "2026-12-30T22:19:54.598Z"
   },
   {
    "id": "sie-04917327b0",
@@ -968,12 +880,12 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159910",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.381Z"
+   "fetched_at": "2026-12-30T22:19:54.598Z"
   },
   {
    "id": "sie-cbfb2ee437",
    "source": "smithsonian-events",
-   "title": "CANCELLED - Wonderplace",
+   "title": "Wonderplace",
    "desc": "This learning space designed especially for children ages six and under combines age appropriate activities with museum collections and touchable objects to provide a gateway to history and a place to exercise curiosity for the youngest historians. &#160; Admission to Wonderplace is on a first come, first-served basis. At busy times, we may use FREE, timed tickets to minimize wait time if needed. ",
    "start": "2027-01-07T10:00:00-05:00",
    "end": "2027-01-07T16:00:00-05:00",
@@ -990,7 +902,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179784481",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.382Z"
+   "fetched_at": "2026-12-30T22:19:54.599Z"
   },
   {
    "id": "sie-d5d09e92a6",
@@ -1012,7 +924,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809377",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.382Z"
+   "fetched_at": "2026-12-30T22:19:54.599Z"
   },
   {
    "id": "sie-fe7cd55669",
@@ -1034,7 +946,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809368",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.382Z"
+   "fetched_at": "2026-12-30T22:19:54.599Z"
   },
   {
    "id": "nps-6c64bddad4",
@@ -1056,7 +968,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:10.526Z"
+   "fetched_at": "2026-12-30T22:19:53.044Z"
   },
   {
    "id": "sie-5bc9d2709e",
@@ -1078,7 +990,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159911",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.382Z"
+   "fetched_at": "2026-12-30T22:19:54.599Z"
   },
   {
    "id": "sie-b71d1213cc",
@@ -1100,7 +1012,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179648160",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.382Z"
+   "fetched_at": "2026-12-30T22:19:54.599Z"
   },
   {
    "id": "sie-b429fc5396",
@@ -1122,7 +1034,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D182388261",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.383Z"
+   "fetched_at": "2026-12-30T22:19:54.600Z"
   },
   {
    "id": "sie-e92ef9f881",
@@ -1144,7 +1056,29 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207817559",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.383Z"
+   "fetched_at": "2026-12-30T22:19:54.600Z"
+  },
+  {
+   "id": "sie-7284af9f1f",
+   "source": "smithsonian-events",
+   "title": "Puro Ritmo! The Musical Journey of Salsa Exhibition Highlights Tour",
+   "desc": "Experience the rhythm, history, and energy of salsa music through a guided tour of \"&#161;Puro Ritmo! The Musical Journey of Salsa,\" a bilingual multimedia exhibition presented by the Smithsonian&#8217;s National Museum of the American Latino and on view in the Molina Family Latino Gallery at the National Museum of American History. This vibrant exhibition traces salsa&#8217;s journey from its Afr",
+   "start": "2027-01-08T10:30:00-05:00",
+   "end": "2027-01-08T11:30:00-05:00",
+   "venue": {
+    "name": "American History Museum",
+    "address": null,
+    "lat": null,
+    "lon": null
+   },
+   "age_min_m": null,
+   "age_max_m": null,
+   "cost": "free",
+   "setting": "out",
+   "weather": "unknown",
+   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215706966",
+   "status": "draft",
+   "fetched_at": "2026-12-30T22:19:54.600Z"
   },
   {
    "id": "sie-093e0d92bf",
@@ -1166,7 +1100,29 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D202310103",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.383Z"
+   "fetched_at": "2026-12-30T22:19:54.600Z"
+  },
+  {
+   "id": "sie-c3143c979f",
+   "source": "smithsonian-events",
+   "title": "Puro Ritmo! The Musical Journey of Salsa Exhibition Highlights Tour",
+   "desc": "Experience the rhythm, history, and energy of salsa music through a guided tour of \"&#161;Puro Ritmo! The Musical Journey of Salsa,\" a bilingual multimedia exhibition presented by the Smithsonian&#8217;s National Museum of the American Latino and on view in the Molina Family Latino Gallery at the National Museum of American History. This vibrant exhibition traces salsa&#8217;s journey from its Afr",
+   "start": "2027-01-08T13:30:00-05:00",
+   "end": "2027-01-08T14:30:00-05:00",
+   "venue": {
+    "name": "American History Museum",
+    "address": null,
+    "lat": null,
+    "lon": null
+   },
+   "age_min_m": null,
+   "age_max_m": null,
+   "cost": "free",
+   "setting": "out",
+   "weather": "unknown",
+   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215708765",
+   "status": "draft",
+   "fetched_at": "2026-12-30T22:19:54.600Z"
   },
   {
    "id": "nps-ebefc32c3f",
@@ -1188,7 +1144,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:10.520Z"
+   "fetched_at": "2026-12-30T22:19:53.037Z"
   },
   {
    "id": "sie-7ebcc3406c",
@@ -1210,7 +1166,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D214078107",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.383Z"
+   "fetched_at": "2026-12-30T22:19:54.601Z"
   },
   {
    "id": "sie-763df991a0",
@@ -1232,7 +1188,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207172277",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.383Z"
+   "fetched_at": "2026-12-30T22:19:54.601Z"
   },
   {
    "id": "sie-db2e326684",
@@ -1276,7 +1232,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159912",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.384Z"
+   "fetched_at": "2026-12-30T22:19:54.601Z"
   },
   {
    "id": "sie-22ddcc95a2",
@@ -1298,7 +1254,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179650073",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.384Z"
+   "fetched_at": "2026-12-30T22:19:54.601Z"
   },
   {
    "id": "sie-9aeefaacb4",
@@ -1320,7 +1276,29 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215780869",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.384Z"
+   "fetched_at": "2026-12-30T22:19:54.601Z"
+  },
+  {
+   "id": "sie-2d53924410",
+   "source": "smithsonian-events",
+   "title": "Puro Ritmo! The Musical Journey of Salsa Exhibition Highlights Tour",
+   "desc": "Experience the rhythm, history, and energy of salsa music through a guided tour of \"&#161;Puro Ritmo! The Musical Journey of Salsa,\" a bilingual multimedia exhibition presented by the Smithsonian&#8217;s National Museum of the American Latino and on view in the Molina Family Latino Gallery at the National Museum of American History. This vibrant exhibition traces salsa&#8217;s journey from its Afr",
+   "start": "2027-01-09T10:30:00-05:00",
+   "end": "2027-01-09T11:30:00-05:00",
+   "venue": {
+    "name": "American History Museum",
+    "address": null,
+    "lat": null,
+    "lon": null
+   },
+   "age_min_m": null,
+   "age_max_m": null,
+   "cost": "free",
+   "setting": "out",
+   "weather": "unknown",
+   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215706967",
+   "status": "draft",
+   "fetched_at": "2026-12-30T22:19:54.602Z"
   },
   {
    "id": "nps-6890a73d5c",
@@ -1342,7 +1320,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:10.522Z"
+   "fetched_at": "2026-12-30T22:19:53.040Z"
   },
   {
    "id": "sie-e3498ad63b",
@@ -1364,7 +1342,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D214880806",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.384Z"
+   "fetched_at": "2026-12-30T22:19:54.602Z"
   },
   {
    "id": "sie-13323bfc8e",
@@ -1386,7 +1364,29 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215706765",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.384Z"
+   "fetched_at": "2026-12-30T22:19:54.602Z"
+  },
+  {
+   "id": "sie-0f72ea4783",
+   "source": "smithsonian-events",
+   "title": "Puro Ritmo! The Musical Journey of Salsa Exhibition Highlights Tour",
+   "desc": "Experience the rhythm, history, and energy of salsa music through a guided tour of \"&#161;Puro Ritmo! The Musical Journey of Salsa,\" a bilingual multimedia exhibition presented by the Smithsonian&#8217;s National Museum of the American Latino and on view in the Molina Family Latino Gallery at the National Museum of American History. This vibrant exhibition traces salsa&#8217;s journey from its Afr",
+   "start": "2027-01-09T13:30:00-05:00",
+   "end": "2027-01-09T14:30:00-05:00",
+   "venue": {
+    "name": "American History Museum",
+    "address": null,
+    "lat": null,
+    "lon": null
+   },
+   "age_min_m": null,
+   "age_max_m": null,
+   "cost": "free",
+   "setting": "out",
+   "weather": "unknown",
+   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215708766",
+   "status": "draft",
+   "fetched_at": "2026-12-30T22:19:54.602Z"
   },
   {
    "id": "nps-405fb7b85e",
@@ -1408,7 +1408,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:10.526Z"
+   "fetched_at": "2026-12-30T22:19:53.045Z"
   },
   {
    "id": "nps-b05d90eb5f",
@@ -1430,7 +1430,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:10.525Z"
+   "fetched_at": "2026-12-30T22:19:53.043Z"
   },
   {
    "id": "sie-d073ea3c0a",
@@ -1452,7 +1452,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159913",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.384Z"
+   "fetched_at": "2026-12-30T22:19:54.602Z"
   },
   {
    "id": "sie-1b7c5bf979",
@@ -1474,7 +1474,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179650479",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.385Z"
+   "fetched_at": "2026-12-30T22:19:54.603Z"
   },
   {
    "id": "nps-80a965ce17",
@@ -1496,7 +1496,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:10.522Z"
+   "fetched_at": "2026-12-30T22:19:53.040Z"
   },
   {
    "id": "sie-4428a323e7",
@@ -1518,7 +1518,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D193481005",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.385Z"
+   "fetched_at": "2026-12-30T22:19:54.603Z"
   },
   {
    "id": "sie-5dcf540990",
@@ -1540,7 +1540,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D214880783",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.385Z"
+   "fetched_at": "2026-12-30T22:19:54.603Z"
   },
   {
    "id": "sie-baacc0deb3",
@@ -1562,7 +1562,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D212420637",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.385Z"
+   "fetched_at": "2026-12-30T22:19:54.603Z"
   },
   {
    "id": "sie-3489dd5be7",
@@ -1584,7 +1584,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D213769021",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.386Z"
+   "fetched_at": "2026-12-30T22:19:54.604Z"
   },
   {
    "id": "sie-1e8a9c97a1",
@@ -1606,7 +1606,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809369",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.386Z"
+   "fetched_at": "2026-12-30T22:19:54.604Z"
   },
   {
    "id": "sie-4cf6b3ce04",
@@ -1628,12 +1628,12 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159914",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.387Z"
+   "fetched_at": "2026-12-30T22:19:54.605Z"
   },
   {
    "id": "sie-b8646d003c",
    "source": "smithsonian-events",
-   "title": "CANCELLED - Wonderplace",
+   "title": "Wonderplace",
    "desc": "This learning space designed especially for children ages six and under combines age appropriate activities with museum collections and touchable objects to provide a gateway to history and a place to exercise curiosity for the youngest historians. &#160; Admission to Wonderplace is on a first come, first-served basis. At busy times, we may use FREE, timed tickets to minimize wait time if needed. ",
    "start": "2027-01-13T10:00:00-05:00",
    "end": "2027-01-13T16:00:00-05:00",
@@ -1650,7 +1650,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179998133",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.387Z"
+   "fetched_at": "2026-12-30T22:19:54.605Z"
   },
   {
    "id": "sie-0873457534",
@@ -1672,7 +1672,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D212420638",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.387Z"
+   "fetched_at": "2026-12-30T22:19:54.605Z"
   },
   {
    "id": "sie-b428101e35",
@@ -1694,12 +1694,12 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159915",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.387Z"
+   "fetched_at": "2026-12-30T22:19:54.606Z"
   },
   {
    "id": "sie-7eb858b4b0",
    "source": "smithsonian-events",
-   "title": "CANCELLED - Wonderplace",
+   "title": "Wonderplace",
    "desc": "This learning space designed especially for children ages six and under combines age appropriate activities with museum collections and touchable objects to provide a gateway to history and a place to exercise curiosity for the youngest historians. &#160; Admission to Wonderplace is on a first come, first-served basis. At busy times, we may use FREE, timed tickets to minimize wait time if needed. ",
    "start": "2027-01-14T10:00:00-05:00",
    "end": "2027-01-14T16:00:00-05:00",
@@ -1716,7 +1716,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179784482",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.388Z"
+   "fetched_at": "2026-12-30T22:19:54.606Z"
   },
   {
    "id": "sie-3322b96520",
@@ -1738,7 +1738,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809378",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.388Z"
+   "fetched_at": "2026-12-30T22:19:54.606Z"
   },
   {
    "id": "sie-908217ebfe",
@@ -1760,7 +1760,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809370",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.388Z"
+   "fetched_at": "2026-12-30T22:19:54.606Z"
   },
   {
    "id": "nps-33ac6a5600",
@@ -1782,7 +1782,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:10.527Z"
+   "fetched_at": "2026-12-30T22:19:53.045Z"
   },
   {
    "id": "sie-43349c874e",
@@ -1804,7 +1804,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159916",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.388Z"
+   "fetched_at": "2026-12-30T22:19:54.607Z"
   },
   {
    "id": "sie-fb6424c195",
@@ -1826,7 +1826,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180003358",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.389Z"
+   "fetched_at": "2026-12-30T22:19:54.607Z"
   },
   {
    "id": "sie-92dca5f0d1",
@@ -1848,7 +1848,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D182388262",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.389Z"
+   "fetched_at": "2026-12-30T22:19:54.607Z"
   },
   {
    "id": "sie-c2e097f2f0",
@@ -1870,7 +1870,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207817560",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.389Z"
+   "fetched_at": "2026-12-30T22:19:54.607Z"
   },
   {
    "id": "sie-d30e2652bf",
@@ -1958,7 +1958,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:10.520Z"
+   "fetched_at": "2026-12-30T22:19:53.038Z"
   },
   {
    "id": "sie-937a87e0bf",
@@ -1980,7 +1980,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D212420639",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.390Z"
+   "fetched_at": "2026-12-30T22:19:54.607Z"
   },
   {
    "id": "sie-d0b66db715",
@@ -2002,7 +2002,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159917",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.390Z"
+   "fetched_at": "2026-12-30T22:19:54.608Z"
   },
   {
    "id": "sie-5c36f7df7e",
@@ -2024,7 +2024,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180004918",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.390Z"
+   "fetched_at": "2026-12-30T22:19:54.608Z"
   },
   {
    "id": "sie-6a4f1dca54",
@@ -2046,7 +2046,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215780870",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.390Z"
+   "fetched_at": "2026-12-30T22:19:54.608Z"
   },
   {
    "id": "sie-deec9cb945",
@@ -2112,7 +2112,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215336796",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.391Z"
+   "fetched_at": "2026-12-30T22:19:54.608Z"
   },
   {
    "id": "nps-8dc19c88e2",
@@ -2134,7 +2134,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:10.522Z"
+   "fetched_at": "2026-12-30T22:19:53.040Z"
   },
   {
    "id": "sie-d6bccab1e7",
@@ -2156,7 +2156,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D214880808",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.391Z"
+   "fetched_at": "2026-12-30T22:19:54.608Z"
   },
   {
    "id": "sie-01b6dd11c0",
@@ -2178,7 +2178,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215391140",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.391Z"
+   "fetched_at": "2026-12-30T22:19:54.609Z"
   },
   {
    "id": "sie-877234d9d7",
@@ -2222,7 +2222,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:10.525Z"
+   "fetched_at": "2026-12-30T22:19:53.043Z"
   },
   {
    "id": "sie-f7c3c085ef",
@@ -2244,7 +2244,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159918",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.391Z"
+   "fetched_at": "2026-12-30T22:19:54.609Z"
   },
   {
    "id": "sie-c4fe77ae56",
@@ -2266,7 +2266,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180005259",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.392Z"
+   "fetched_at": "2026-12-30T22:19:54.609Z"
   },
   {
    "id": "nps-8149a5d69a",
@@ -2288,7 +2288,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:10.522Z"
+   "fetched_at": "2026-12-30T22:19:53.040Z"
   },
   {
    "id": "sie-367190e441",
@@ -2310,7 +2310,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215958029",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.392Z"
+   "fetched_at": "2026-12-30T22:19:54.610Z"
   },
   {
    "id": "sie-13b08769d2",
@@ -2332,7 +2332,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207172296",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.392Z"
+   "fetched_at": "2026-12-30T22:19:54.610Z"
   },
   {
    "id": "sie-5ba871a8d4",
@@ -2354,7 +2354,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D213769081",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.392Z"
+   "fetched_at": "2026-12-30T22:19:54.610Z"
   },
   {
    "id": "sie-2d238a05a3",
@@ -2376,7 +2376,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809371",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.393Z"
+   "fetched_at": "2026-12-30T22:19:54.610Z"
   },
   {
    "id": "sie-596b6cae68",
@@ -2398,12 +2398,12 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159919",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.393Z"
+   "fetched_at": "2026-12-30T22:19:54.611Z"
   },
   {
    "id": "sie-b8a797f019",
    "source": "smithsonian-events",
-   "title": "CANCELLED - Wonderplace",
+   "title": "Wonderplace",
    "desc": "This learning space designed especially for children ages six and under combines age appropriate activities with museum collections and touchable objects to provide a gateway to history and a place to exercise curiosity for the youngest historians. &#160; Admission to Wonderplace is on a first come, first-served basis. At busy times, we may use FREE, timed tickets to minimize wait time if needed. ",
    "start": "2027-01-20T10:00:00-05:00",
    "end": "2027-01-20T16:00:00-05:00",
@@ -2420,7 +2420,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D179998134",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.393Z"
+   "fetched_at": "2026-12-30T22:19:54.611Z"
   },
   {
    "id": "sie-2744c965ac",
@@ -2442,7 +2442,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D206232389",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.394Z"
+   "fetched_at": "2026-12-30T22:19:54.611Z"
   },
   {
    "id": "sie-096ddd3e0f",
@@ -2464,7 +2464,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207172297",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.394Z"
+   "fetched_at": "2026-12-30T22:19:54.611Z"
   },
   {
    "id": "sie-afce0f3e30",
@@ -2486,7 +2486,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159920",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.394Z"
+   "fetched_at": "2026-12-30T22:19:54.612Z"
   },
   {
    "id": "sie-f56a8e5498",
@@ -2508,7 +2508,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180201731",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.394Z"
+   "fetched_at": "2026-12-30T22:19:54.612Z"
   },
   {
    "id": "sie-656bd6f978",
@@ -2530,7 +2530,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809379",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.395Z"
+   "fetched_at": "2026-12-30T22:19:54.612Z"
   },
   {
    "id": "sie-e8a49ab29b",
@@ -2552,7 +2552,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809372",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.395Z"
+   "fetched_at": "2026-12-30T22:19:54.612Z"
   },
   {
    "id": "nps-103442060b",
@@ -2574,7 +2574,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:10.527Z"
+   "fetched_at": "2026-12-30T22:19:53.045Z"
   },
   {
    "id": "sie-892190898c",
@@ -2596,7 +2596,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159921",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.395Z"
+   "fetched_at": "2026-12-30T22:19:54.612Z"
   },
   {
    "id": "sie-b3e5c1c9d3",
@@ -2618,7 +2618,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180003359",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.396Z"
+   "fetched_at": "2026-12-30T22:19:54.613Z"
   },
   {
    "id": "sie-8f39afd601",
@@ -2640,7 +2640,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D182388263",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.396Z"
+   "fetched_at": "2026-12-30T22:19:54.613Z"
   },
   {
    "id": "sie-2a92210d34",
@@ -2662,7 +2662,51 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207817561",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.396Z"
+   "fetched_at": "2026-12-30T22:19:54.614Z"
+  },
+  {
+   "id": "sie-019c59186d",
+   "source": "smithsonian-events",
+   "title": "Puro Ritmo! The Musical Journey of Salsa Exhibition Highlights Tour",
+   "desc": "Experience the rhythm, history, and energy of salsa music through a guided tour of \"&#161;Puro Ritmo! The Musical Journey of Salsa,\" a bilingual multimedia exhibition presented by the Smithsonian&#8217;s National Museum of the American Latino and on view in the Molina Family Latino Gallery at the National Museum of American History. This vibrant exhibition traces salsa&#8217;s journey from its Afr",
+   "start": "2027-01-22T10:30:00-05:00",
+   "end": "2027-01-22T11:30:00-05:00",
+   "venue": {
+    "name": "American History Museum",
+    "address": null,
+    "lat": null,
+    "lon": null
+   },
+   "age_min_m": null,
+   "age_max_m": null,
+   "cost": "free",
+   "setting": "out",
+   "weather": "unknown",
+   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215706970",
+   "status": "draft",
+   "fetched_at": "2026-12-30T22:19:54.614Z"
+  },
+  {
+   "id": "sie-1527846032",
+   "source": "smithsonian-events",
+   "title": "Puro Ritmo! The Musical Journey of Salsa Exhibition Highlights Tour",
+   "desc": "Experience the rhythm, history, and energy of salsa music through a guided tour of \"&#161;Puro Ritmo! The Musical Journey of Salsa,\" a bilingual multimedia exhibition presented by the Smithsonian&#8217;s National Museum of the American Latino and on view in the Molina Family Latino Gallery at the National Museum of American History. This vibrant exhibition traces salsa&#8217;s journey from its Afr",
+   "start": "2027-01-22T13:30:00-05:00",
+   "end": "2027-01-22T14:30:00-05:00",
+   "venue": {
+    "name": "American History Museum",
+    "address": null,
+    "lat": null,
+    "lon": null
+   },
+   "age_min_m": null,
+   "age_max_m": null,
+   "cost": "free",
+   "setting": "out",
+   "weather": "unknown",
+   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215708769",
+   "status": "draft",
+   "fetched_at": "2026-12-30T22:19:54.614Z"
   },
   {
    "id": "nps-c4eb306966",
@@ -2684,7 +2728,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:10.520Z"
+   "fetched_at": "2026-12-30T22:19:53.038Z"
   },
   {
    "id": "sie-c48f0298bb",
@@ -2706,7 +2750,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207172298",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.396Z"
+   "fetched_at": "2026-12-30T22:19:54.614Z"
   },
   {
    "id": "sie-6c3d9a97ea",
@@ -2728,7 +2772,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159922",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.397Z"
+   "fetched_at": "2026-12-30T22:19:54.615Z"
   },
   {
    "id": "sie-9930b64586",
@@ -2750,7 +2794,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180004919",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.397Z"
+   "fetched_at": "2026-12-30T22:19:54.615Z"
   },
   {
    "id": "sie-be3781bf9d",
@@ -2772,7 +2816,29 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215975926",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.396Z"
+   "fetched_at": "2026-12-30T22:19:54.614Z"
+  },
+  {
+   "id": "sie-a8d3b37d67",
+   "source": "smithsonian-events",
+   "title": "Puro Ritmo! The Musical Journey of Salsa Exhibition Highlights Tour",
+   "desc": "Experience the rhythm, history, and energy of salsa music through a guided tour of \"&#161;Puro Ritmo! The Musical Journey of Salsa,\" a bilingual multimedia exhibition presented by the Smithsonian&#8217;s National Museum of the American Latino and on view in the Molina Family Latino Gallery at the National Museum of American History. This vibrant exhibition traces salsa&#8217;s journey from its Afr",
+   "start": "2027-01-23T10:30:00-05:00",
+   "end": "2027-01-23T11:30:00-05:00",
+   "venue": {
+    "name": "American History Museum",
+    "address": null,
+    "lat": null,
+    "lon": null
+   },
+   "age_min_m": null,
+   "age_max_m": null,
+   "cost": "free",
+   "setting": "out",
+   "weather": "unknown",
+   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215706969",
+   "status": "draft",
+   "fetched_at": "2026-12-30T22:19:54.615Z"
   },
   {
    "id": "nps-36c3ffb8d9",
@@ -2794,7 +2860,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:10.522Z"
+   "fetched_at": "2026-12-30T22:19:53.040Z"
   },
   {
    "id": "sie-155c0d0701",
@@ -2816,7 +2882,29 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D214880810",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.397Z"
+   "fetched_at": "2026-12-30T22:19:54.615Z"
+  },
+  {
+   "id": "sie-50e60949df",
+   "source": "smithsonian-events",
+   "title": "Puro Ritmo! The Musical Journey of Salsa Exhibition Highlights Tour",
+   "desc": "Experience the rhythm, history, and energy of salsa music through a guided tour of \"&#161;Puro Ritmo! The Musical Journey of Salsa,\" a bilingual multimedia exhibition presented by the Smithsonian&#8217;s National Museum of the American Latino and on view in the Molina Family Latino Gallery at the National Museum of American History. This vibrant exhibition traces salsa&#8217;s journey from its Afr",
+   "start": "2027-01-23T13:30:00-05:00",
+   "end": "2027-01-23T14:30:00-05:00",
+   "venue": {
+    "name": "American History Museum",
+    "address": null,
+    "lat": null,
+    "lon": null
+   },
+   "age_min_m": null,
+   "age_max_m": null,
+   "cost": "free",
+   "setting": "out",
+   "weather": "unknown",
+   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215708767",
+   "status": "draft",
+   "fetched_at": "2026-12-30T22:19:54.615Z"
   },
   {
    "id": "nps-4595c3a62c",
@@ -2838,7 +2926,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:10.527Z"
+   "fetched_at": "2026-12-30T22:19:53.045Z"
   },
   {
    "id": "nps-20b2c9ffc7",
@@ -2860,7 +2948,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:10.525Z"
+   "fetched_at": "2026-12-30T22:19:53.043Z"
   },
   {
    "id": "sie-3244b5d569",
@@ -2882,7 +2970,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159923",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.397Z"
+   "fetched_at": "2026-12-30T22:19:54.616Z"
   },
   {
    "id": "sie-893e0b8b19",
@@ -2904,7 +2992,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180005260",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.397Z"
+   "fetched_at": "2026-12-30T22:19:54.616Z"
   },
   {
    "id": "nps-ab87d69f29",
@@ -2926,7 +3014,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:10.523Z"
+   "fetched_at": "2026-12-30T22:19:53.040Z"
   },
   {
    "id": "sie-a85344fdc6",
@@ -2970,7 +3058,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D193481006",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.398Z"
+   "fetched_at": "2026-12-30T22:19:54.616Z"
   },
   {
    "id": "sie-3a3f176c3a",
@@ -2992,7 +3080,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D214880785",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.398Z"
+   "fetched_at": "2026-12-30T22:19:54.616Z"
   },
   {
    "id": "sie-84dfc01221",
@@ -3014,7 +3102,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207172372",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.398Z"
+   "fetched_at": "2026-12-30T22:19:54.616Z"
   },
   {
    "id": "sie-8304803d2f",
@@ -3036,7 +3124,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D213769085",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.399Z"
+   "fetched_at": "2026-12-30T22:19:54.617Z"
   },
   {
    "id": "sie-3371725442",
@@ -3058,7 +3146,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809373",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.399Z"
+   "fetched_at": "2026-12-30T22:19:54.617Z"
   },
   {
    "id": "sie-aab4fa50c2",
@@ -3080,12 +3168,12 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159924",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.399Z"
+   "fetched_at": "2026-12-30T22:19:54.617Z"
   },
   {
    "id": "sie-cf71f2f7f8",
    "source": "smithsonian-events",
-   "title": "CANCELLED - Wonderplace",
+   "title": "Wonderplace",
    "desc": "This learning space designed especially for children ages six and under combines age appropriate activities with museum collections and touchable objects to provide a gateway to history and a place to exercise curiosity for the youngest historians. &#160; Admission to Wonderplace is on a first come, first-served basis. At busy times, we may use FREE, timed tickets to minimize wait time if needed. ",
    "start": "2027-01-27T10:00:00-05:00",
    "end": "2027-01-27T16:00:00-05:00",
@@ -3102,7 +3190,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180493176",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.399Z"
+   "fetched_at": "2026-12-30T22:19:54.618Z"
   },
   {
    "id": "sie-6402f25fa6",
@@ -3124,7 +3212,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215780871",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.399Z"
+   "fetched_at": "2026-12-30T22:19:54.617Z"
   },
   {
    "id": "sie-6e18bdc7f9",
@@ -3146,7 +3234,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D214477493",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.400Z"
+   "fetched_at": "2026-12-30T22:19:54.618Z"
   },
   {
    "id": "sie-6f3f4fe840",
@@ -3168,7 +3256,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207172373",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.400Z"
+   "fetched_at": "2026-12-30T22:19:54.618Z"
   },
   {
    "id": "sie-9681f1b724",
@@ -3190,7 +3278,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159925",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.400Z"
+   "fetched_at": "2026-12-30T22:19:54.618Z"
   },
   {
    "id": "sie-2d61dedf2e",
@@ -3212,7 +3300,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180201732",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.400Z"
+   "fetched_at": "2026-12-30T22:19:54.618Z"
   },
   {
    "id": "sie-20cfd02b57",
@@ -3234,7 +3322,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809380",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.400Z"
+   "fetched_at": "2026-12-30T22:19:54.618Z"
   },
   {
    "id": "sie-13dccf2303",
@@ -3256,7 +3344,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809374",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.400Z"
+   "fetched_at": "2026-12-30T22:19:54.619Z"
   },
   {
    "id": "sie-4cd1cc1512",
@@ -3278,7 +3366,29 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215222748",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.401Z"
+   "fetched_at": "2026-12-30T22:19:54.619Z"
+  },
+  {
+   "id": "sie-e552baa241",
+   "source": "smithsonian-events",
+   "title": "An Evening with Rita Moreno",
+   "desc": "Join the Smithsonian&#8217;s National Museum of the American Latino for a special evening celebrating the life, career and lasting impact of Rita Moreno, the award-winning actress, trailblazer and advocate whose contributions have helped shape American arts and culture. Moreno will join journalist and museum board member Soledad O&#8217;Brien for an on-stage conversation reflecting on her remarkab",
+   "start": "2027-01-28T19:00:00-05:00",
+   "end": "2027-01-28T20:30:00-05:00",
+   "venue": {
+    "name": "American Latino Museum",
+    "address": null,
+    "lat": null,
+    "lon": null
+   },
+   "age_min_m": null,
+   "age_max_m": null,
+   "cost": "free",
+   "setting": "out",
+   "weather": "unknown",
+   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D216819936",
+   "status": "draft",
+   "fetched_at": "2026-12-30T22:19:54.619Z"
   },
   {
    "id": "sie-5d5e072d74",
@@ -3300,7 +3410,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159926",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.401Z"
+   "fetched_at": "2026-12-30T22:19:54.619Z"
   },
   {
    "id": "sie-efdd834080",
@@ -3322,7 +3432,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180497950",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.401Z"
+   "fetched_at": "2026-12-30T22:19:54.619Z"
   },
   {
    "id": "sie-ab4312d9fb",
@@ -3344,7 +3454,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D182388264",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.401Z"
+   "fetched_at": "2026-12-30T22:19:54.619Z"
   },
   {
    "id": "sie-19c44b99d3",
@@ -3366,7 +3476,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207817562",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.401Z"
+   "fetched_at": "2026-12-30T22:19:54.620Z"
   },
   {
    "id": "sie-188ac31cc4",
@@ -3454,7 +3564,29 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:10.520Z"
+   "fetched_at": "2026-12-30T22:19:53.038Z"
+  },
+  {
+   "id": "sie-75d77b9920",
+   "source": "smithsonian-events",
+   "title": "Morning at the Museum at the National Postal Museum",
+   "desc": "Please join us for the Smithsonian Institution's Morning at the Museum program at the National Postal Museum on Saturday, January 30 from 8:30-10:00 a.m.!&#160;This free, sensory-friendly program is designed for individuals with disabilities and their families. All ages are welcome! Participants will be welcome to entire building and participate in optional hands-on activities before the museum is",
+   "start": "2027-01-30T08:30:00-05:00",
+   "end": "2027-01-30T10:00:00-05:00",
+   "venue": {
+    "name": "Postal Museum",
+    "address": null,
+    "lat": null,
+    "lon": null
+   },
+   "age_min_m": 0,
+   "age_max_m": null,
+   "cost": "free",
+   "setting": "out",
+   "weather": "unknown",
+   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D216823590",
+   "status": "draft",
+   "fetched_at": "2026-12-30T22:19:54.620Z"
   },
   {
    "id": "sie-3c7ca5d820",
@@ -3476,7 +3608,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207172374",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.402Z"
+   "fetched_at": "2026-12-30T22:19:54.620Z"
   },
   {
    "id": "sie-874e9607be",
@@ -3498,7 +3630,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159927",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.402Z"
+   "fetched_at": "2026-12-30T22:19:54.620Z"
   },
   {
    "id": "sie-3e606804bc",
@@ -3520,7 +3652,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180498609",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.402Z"
+   "fetched_at": "2026-12-30T22:19:54.620Z"
   },
   {
    "id": "sie-b2a055d2f2",
@@ -3586,7 +3718,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:10.523Z"
+   "fetched_at": "2026-12-30T22:19:53.041Z"
   },
   {
    "id": "sie-f27c095351",
@@ -3608,7 +3740,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D214880812",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.402Z"
+   "fetched_at": "2026-12-30T22:19:54.621Z"
   },
   {
    "id": "sie-97cc7a5733",
@@ -3652,7 +3784,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:10.525Z"
+   "fetched_at": "2026-12-30T22:19:53.043Z"
   },
   {
    "id": "sie-2aabfe9953",
@@ -3674,7 +3806,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159928",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.403Z"
+   "fetched_at": "2026-12-30T22:19:54.621Z"
   },
   {
    "id": "sie-3dd66366dd",
@@ -3696,7 +3828,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180500265",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.403Z"
+   "fetched_at": "2026-12-30T22:19:54.621Z"
   },
   {
    "id": "nps-b9707aba1e",
@@ -3718,7 +3850,29 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:10.523Z"
+   "fetched_at": "2026-12-30T22:19:53.041Z"
+  },
+  {
+   "id": "sie-322ee6d942",
+   "source": "smithsonian-events",
+   "title": "Outcry",
+   "desc": "Watch the Trailer Soheil Beiraghi&#8217;s hyperkinetic fourth feature film stars Sarvin Zabetian as a pugnacious young woman with a beautiful singing voice who chafes against Iran&#8217;s law against women singing in public by performing on the street in Tehran&#8217;s underground late night world of musicians, drug dealers, and punks. There she meets Bebin (Amir Jadidi), a gregarious marijuana en",
+   "start": "2027-01-31T14:00:00-05:00",
+   "end": "2027-01-31T16:00:00-05:00",
+   "venue": {
+    "name": "Asian Art Museum",
+    "address": null,
+    "lat": null,
+    "lon": null
+   },
+   "age_min_m": null,
+   "age_max_m": null,
+   "cost": "free",
+   "setting": "out",
+   "weather": "unknown",
+   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215336866",
+   "status": "draft",
+   "fetched_at": "2026-12-30T22:19:54.622Z"
   },
   {
    "id": "sie-574f990c4d",
@@ -3740,7 +3894,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D214880788",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.403Z"
+   "fetched_at": "2026-12-30T22:19:54.622Z"
   },
   {
    "id": "sie-a0e116354c",
@@ -3762,7 +3916,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207172382",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.404Z"
+   "fetched_at": "2026-12-30T22:19:54.622Z"
   },
   {
    "id": "sie-f5ba1cc8c4",
@@ -3784,7 +3938,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809396",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.404Z"
+   "fetched_at": "2026-12-30T22:19:54.622Z"
   },
   {
    "id": "sie-419c2458fa",
@@ -3806,12 +3960,12 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159929",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.404Z"
+   "fetched_at": "2026-12-30T22:19:54.623Z"
   },
   {
    "id": "sie-853ad6ee57",
    "source": "smithsonian-events",
-   "title": "CANCELLED - Wonderplace",
+   "title": "Wonderplace",
    "desc": "This learning space designed especially for children ages six and under combines age appropriate activities with museum collections and touchable objects to provide a gateway to history and a place to exercise curiosity for the youngest historians. &#160; Admission to Wonderplace is on a first come, first-served basis. At busy times, we may use FREE, timed tickets to minimize wait time if needed. ",
    "start": "2027-02-03T10:00:00-05:00",
    "end": "2027-02-03T16:00:00-05:00",
@@ -3828,7 +3982,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180493177",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.404Z"
+   "fetched_at": "2026-12-30T22:19:54.623Z"
   },
   {
    "id": "sie-d47e940621",
@@ -3850,7 +4004,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207172383",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.405Z"
+   "fetched_at": "2026-12-30T22:19:54.623Z"
   },
   {
    "id": "sie-119d566917",
@@ -3872,7 +4026,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159930",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.405Z"
+   "fetched_at": "2026-12-30T22:19:54.623Z"
   },
   {
    "id": "sie-d70156348c",
@@ -3894,7 +4048,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180718574",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.405Z"
+   "fetched_at": "2026-12-30T22:19:54.623Z"
   },
   {
    "id": "sie-a924b643da",
@@ -3916,7 +4070,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809409",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.405Z"
+   "fetched_at": "2026-12-30T22:19:54.624Z"
   },
   {
    "id": "sie-f20637ed33",
@@ -3938,7 +4092,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809397",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.405Z"
+   "fetched_at": "2026-12-30T22:19:54.624Z"
   },
   {
    "id": "sie-29827d587e",
@@ -3960,7 +4114,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159931",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.406Z"
+   "fetched_at": "2026-12-30T22:19:54.624Z"
   },
   {
    "id": "sie-4a5bc1f309",
@@ -3982,7 +4136,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180497951",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.406Z"
+   "fetched_at": "2026-12-30T22:19:54.624Z"
   },
   {
    "id": "sie-973648a832",
@@ -4004,7 +4158,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D182388265",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.406Z"
+   "fetched_at": "2026-12-30T22:19:54.624Z"
   },
   {
    "id": "sie-34a4ff879b",
@@ -4026,7 +4180,51 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207817563",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.406Z"
+   "fetched_at": "2026-12-30T22:19:54.625Z"
+  },
+  {
+   "id": "sie-c9e7b304ee",
+   "source": "smithsonian-events",
+   "title": "Puro Ritmo! The Musical Journey of Salsa Exhibition Highlights Tour",
+   "desc": "Experience the rhythm, history, and energy of salsa music through a guided tour of \"&#161;Puro Ritmo! The Musical Journey of Salsa,\" a bilingual multimedia exhibition presented by the Smithsonian&#8217;s National Museum of the American Latino and on view in the Molina Family Latino Gallery at the National Museum of American History. This vibrant exhibition traces salsa&#8217;s journey from its Afr",
+   "start": "2027-02-05T10:30:00-05:00",
+   "end": "2027-02-05T11:30:00-05:00",
+   "venue": {
+    "name": "American History Museum",
+    "address": null,
+    "lat": null,
+    "lon": null
+   },
+   "age_min_m": null,
+   "age_max_m": null,
+   "cost": "free",
+   "setting": "out",
+   "weather": "unknown",
+   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D216809067",
+   "status": "draft",
+   "fetched_at": "2026-12-30T22:19:54.625Z"
+  },
+  {
+   "id": "sie-6ae3c2ccff",
+   "source": "smithsonian-events",
+   "title": "Cooking Up History: African American Food from Page to Plate with Chef Ramin Coles",
+   "desc": "Join us for a Cooking Up History conversation and demonstration on the creativity and legacy of African American food with Chef Ramin Coles. Highlighting recipes passed down through generations and dishes that have become staples of American cooking, this program will explore how chefs and home cooks have preserved and shared culinary knowledge, adapted ingredients, and developed distinctive flavo",
+   "start": "2027-02-05T12:00:00-05:00",
+   "end": "2027-02-05T13:00:00-05:00",
+   "venue": {
+    "name": "American History Museum",
+    "address": null,
+    "lat": null,
+    "lon": null
+   },
+   "age_min_m": 0,
+   "age_max_m": null,
+   "cost": "free",
+   "setting": "out",
+   "weather": "unknown",
+   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D216809261",
+   "status": "draft",
+   "fetched_at": "2026-12-30T22:19:54.625Z"
   },
   {
    "id": "sie-f6dddc096e",
@@ -4048,7 +4246,29 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D202310391",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.406Z"
+   "fetched_at": "2026-12-30T22:19:54.625Z"
+  },
+  {
+   "id": "sie-3c1a84fc44",
+   "source": "smithsonian-events",
+   "title": "Puro Ritmo! The Musical Journey of Salsa Exhibition Highlights Tour",
+   "desc": "Experience the rhythm, history, and energy of salsa music through a guided tour of \"&#161;Puro Ritmo! The Musical Journey of Salsa,\" a bilingual multimedia exhibition presented by the Smithsonian&#8217;s National Museum of the American Latino and on view in the Molina Family Latino Gallery at the National Museum of American History. This vibrant exhibition traces salsa&#8217;s journey from its Afr",
+   "start": "2027-02-05T13:30:00-05:00",
+   "end": "2027-02-05T14:30:00-05:00",
+   "venue": {
+    "name": "American History Museum",
+    "address": null,
+    "lat": null,
+    "lon": null
+   },
+   "age_min_m": null,
+   "age_max_m": null,
+   "cost": "free",
+   "setting": "out",
+   "weather": "unknown",
+   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D216809086",
+   "status": "draft",
+   "fetched_at": "2026-12-30T22:19:54.625Z"
   },
   {
    "id": "nps-7b522a9ef3",
@@ -4070,7 +4290,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:10.521Z"
+   "fetched_at": "2026-12-30T22:19:53.038Z"
   },
   {
    "id": "sie-c42f254509",
@@ -4092,7 +4312,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215341020",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.407Z"
+   "fetched_at": "2026-12-30T22:19:54.626Z"
   },
   {
    "id": "sie-2b9542e5c6",
@@ -4114,7 +4334,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207172384",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.407Z"
+   "fetched_at": "2026-12-30T22:19:54.626Z"
   },
   {
    "id": "sie-6ce437eb5b",
@@ -4136,7 +4356,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159932",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.407Z"
+   "fetched_at": "2026-12-30T22:19:54.626Z"
   },
   {
    "id": "sie-544150cbe8",
@@ -4158,7 +4378,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180498610",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.407Z"
+   "fetched_at": "2026-12-30T22:19:54.626Z"
   },
   {
    "id": "nps-ae52fd054a",
@@ -4180,7 +4400,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:10.523Z"
+   "fetched_at": "2026-12-30T22:19:53.041Z"
   },
   {
    "id": "sie-444c389c26",
@@ -4202,7 +4422,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215164010",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.407Z"
+   "fetched_at": "2026-12-30T22:19:54.626Z"
   },
   {
    "id": "sie-fdfb168fe4",
@@ -4224,7 +4444,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D214880814",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.407Z"
+   "fetched_at": "2026-12-30T22:19:54.626Z"
   },
   {
    "id": "nps-794680d75e",
@@ -4246,7 +4466,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:10.525Z"
+   "fetched_at": "2026-12-30T22:19:53.043Z"
   },
   {
    "id": "sie-421d4430fa",
@@ -4268,7 +4488,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159933",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.408Z"
+   "fetched_at": "2026-12-30T22:19:54.627Z"
   },
   {
    "id": "sie-d29c10fcae",
@@ -4290,7 +4510,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180500266",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.408Z"
+   "fetched_at": "2026-12-30T22:19:54.627Z"
   },
   {
    "id": "nps-6c2188dac7",
@@ -4312,7 +4532,7 @@
    "weather": "any",
    "url": "https://www.nps.gov/planyourvisit/event-search.htm",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:10.523Z"
+   "fetched_at": "2026-12-30T22:19:53.041Z"
   },
   {
    "id": "sie-8d83e107c4",
@@ -4334,7 +4554,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D193481007",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.408Z"
+   "fetched_at": "2026-12-30T22:19:54.628Z"
   },
   {
    "id": "sie-8847124bce",
@@ -4356,7 +4576,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D214880790",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.408Z"
+   "fetched_at": "2026-12-30T22:19:54.628Z"
   },
   {
    "id": "sie-98591651c9",
@@ -4378,7 +4598,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207172390",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.409Z"
+   "fetched_at": "2026-12-30T22:19:54.628Z"
   },
   {
    "id": "sie-b15ad20384",
@@ -4400,7 +4620,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D213769089",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.409Z"
+   "fetched_at": "2026-12-30T22:19:54.628Z"
   },
   {
    "id": "sie-c6defe5e96",
@@ -4422,7 +4642,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809398",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.409Z"
+   "fetched_at": "2026-12-30T22:19:54.628Z"
   },
   {
    "id": "sie-dcdf944091",
@@ -4444,7 +4664,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159934",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.410Z"
+   "fetched_at": "2026-12-30T22:19:54.629Z"
   },
   {
    "id": "sie-1357e2a39b",
@@ -4466,7 +4686,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180949082",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.410Z"
+   "fetched_at": "2026-12-30T22:19:54.629Z"
   },
   {
    "id": "sie-6d4ee493d0",
@@ -4488,7 +4708,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215341173",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.410Z"
+   "fetched_at": "2026-12-30T22:19:54.629Z"
   },
   {
    "id": "sie-9b032791ef",
@@ -4510,7 +4730,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207172391",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.410Z"
+   "fetched_at": "2026-12-30T22:19:54.630Z"
   },
   {
    "id": "sie-46d66afa6a",
@@ -4532,7 +4752,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159935",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.410Z"
+   "fetched_at": "2026-12-30T22:19:54.630Z"
   },
   {
    "id": "sie-053120b718",
@@ -4554,7 +4774,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180718575",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.411Z"
+   "fetched_at": "2026-12-30T22:19:54.630Z"
   },
   {
    "id": "sie-25d7c9d24d",
@@ -4576,7 +4796,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809410",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.411Z"
+   "fetched_at": "2026-12-30T22:19:54.630Z"
   },
   {
    "id": "sie-7549f185b3",
@@ -4598,7 +4818,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211809399",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.411Z"
+   "fetched_at": "2026-12-30T22:19:54.631Z"
   },
   {
    "id": "sie-bfc76478b9",
@@ -4620,7 +4840,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159936",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.411Z"
+   "fetched_at": "2026-12-30T22:19:54.631Z"
   },
   {
    "id": "sie-4b077f81b8",
@@ -4642,7 +4862,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180952574",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.412Z"
+   "fetched_at": "2026-12-30T22:19:54.631Z"
   },
   {
    "id": "sie-9218f8ccb0",
@@ -4664,7 +4884,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D182388266",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.412Z"
+   "fetched_at": "2026-12-30T22:19:54.631Z"
   },
   {
    "id": "sie-7ce7fc57a8",
@@ -4686,7 +4906,7 @@
    "weather": "unknown",
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207817564",
    "status": "draft",
-   "fetched_at": "2026-12-29T18:07:11.412Z"
+   "fetched_at": "2026-12-30T22:19:54.632Z"
   },
   {
    "id": "sie-74a6cf9ec1",
@@ -4709,6 +4929,226 @@
    "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215706972",
    "status": "draft",
    "fetched_at": "2026-12-29T18:07:11.412Z"
+  },
+  {
+   "id": "nps-a9349f37e4",
+   "source": "nps-events",
+   "title": "Fun with Flora and Fauna",
+   "desc": "Spend Friday afternoons and Sunday mornings at Rock Creek Park learning about our wild and wonderful urban oasis ! Par k Rangers will teach kids (and people of all ages) about the fantastic flora and fauna in the park. Meet the ranger on the Nature Center front porch.",
+   "start": "2027-02-12T16:00:00-05:00",
+   "end": "2027-02-12T16:30:00-05:00",
+   "venue": {
+    "name": "Rock Creek Park",
+    "address": null,
+    "lat": null,
+    "lon": null
+   },
+   "age_min_m": 0,
+   "age_max_m": null,
+   "cost": "free",
+   "setting": "out",
+   "weather": "any",
+   "url": "https://www.nps.gov/planyourvisit/event-search.htm",
+   "status": "draft",
+   "fetched_at": "2026-12-30T22:19:53.038Z"
+  },
+  {
+   "id": "sie-9f226c277e",
+   "source": "smithsonian-events",
+   "title": "After Hours: Flavors and Spirits of New Orleans",
+   "desc": "Join us for an evening exploring New Orleans through its food, cocktails, and music, discovering the stories, ingredients, and traditions behind some of its most recognizable flavors and sounds. We&#8217;re offering the tastes and sounds of the Big Easy with an evening of drinks, bites, music, and a live cooking demonstration to celebrate one of America's most distinctive culinary cities. From the",
+   "start": "2027-02-12T18:30:00-05:00",
+   "end": "2027-02-12T21:00:00-05:00",
+   "venue": {
+    "name": "American History Museum",
+    "address": null,
+    "lat": null,
+    "lon": null
+   },
+   "age_min_m": 0,
+   "age_max_m": null,
+   "cost": "paid",
+   "setting": "out",
+   "weather": "unknown",
+   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D216734639",
+   "status": "draft",
+   "fetched_at": "2026-12-30T22:19:54.632Z"
+  },
+  {
+   "id": "sie-e55ea65adb",
+   "source": "smithsonian-events",
+   "title": "Little Critters: Nature Play at the Bird House (Great Backyard Bird Count)",
+   "desc": "Calling all budding birders! &#160; Join us for the Backyard Bird Count with creative, drop-in play at the Zoo as we learn about birds of all types and practice our birding skills. Little Critters: Nature Play is designed for ages 0-5 and their caregivers and families. Activities are designed with early learners in mind, but all ages are welcome. Parents and guardians must remain with their childr",
+   "start": "2027-02-13T09:30:00-05:00",
+   "end": "2027-02-13T13:30:00-05:00",
+   "venue": {
+    "name": "National Zoo",
+    "address": null,
+    "lat": null,
+    "lon": null
+   },
+   "age_min_m": 0,
+   "age_max_m": 60,
+   "cost": "free",
+   "setting": "out",
+   "weather": "unknown",
+   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D207172392",
+   "status": "draft",
+   "fetched_at": "2026-12-30T22:19:54.632Z"
+  },
+  {
+   "id": "sie-2819b08327",
+   "source": "smithsonian-events",
+   "title": "Soar Together at Air and Space Family Day: Airships of All Kinds",
+   "desc": "Join Us for a Soar Together Family Days at the Steven F. Udvar-Hazy Center in Chantilly, VA. Families can meet experts, try hands on experiment's and activities, and explore the Museum in new ways.&#160;The theme for this Family Day is airships and lighter-than-air aircraft! Soar Together at Air and Space &#160;is made possible by the generous support of Northrop Grumman.",
+   "start": "2027-02-13T10:00:00-05:00",
+   "end": "2027-02-13T14:00:00-05:00",
+   "venue": {
+    "name": "Air and Space Museum Udvar-Hazy Center",
+    "address": null,
+    "lat": null,
+    "lon": null
+   },
+   "age_min_m": null,
+   "age_max_m": null,
+   "cost": "free",
+   "setting": "out",
+   "weather": "unknown",
+   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D211816071",
+   "status": "draft",
+   "fetched_at": "2026-12-30T22:19:54.632Z"
+  },
+  {
+   "id": "sie-5048ababd1",
+   "source": "smithsonian-events",
+   "title": "Spark!Lab",
+   "desc": "Spark!Lab is where museum visitors become inventors. The Lemelson Center for the Study of Invention and Innovation invites children between the ages of 6 and 12 to create, collaborate, explore, test, experiment and invent. Activities for children and families incorporate traditional science, technology, engineering and math (STEM) with art, history and creativity.",
+   "start": "2027-02-13T10:00:00-05:00",
+   "end": "2027-02-13T16:00:00-05:00",
+   "venue": {
+    "name": "American History Museum",
+    "address": null,
+    "lat": null,
+    "lon": null
+   },
+   "age_min_m": null,
+   "age_max_m": null,
+   "cost": "free",
+   "setting": "out",
+   "weather": "unknown",
+   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D190159937",
+   "status": "draft",
+   "fetched_at": "2026-12-30T22:19:54.632Z"
+  },
+  {
+   "id": "sie-4106393ffd",
+   "source": "smithsonian-events",
+   "title": "Wonderplace",
+   "desc": "This learning space designed especially for children ages six and under combines age appropriate activities with museum collections and touchable objects to provide a gateway to history and a place to exercise curiosity for the youngest historians. &#160; Admission to Wonderplace is on a first come, first-served basis. At busy times, we may use FREE, timed tickets to minimize wait time if needed. ",
+   "start": "2027-02-13T10:00:00-05:00",
+   "end": "2027-02-13T16:00:00-05:00",
+   "venue": {
+    "name": "American History Museum",
+    "address": null,
+    "lat": null,
+    "lon": null
+   },
+   "age_min_m": null,
+   "age_max_m": null,
+   "cost": "free",
+   "setting": "out",
+   "weather": "unknown",
+   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D180953207",
+   "status": "draft",
+   "fetched_at": "2026-12-30T22:19:54.632Z"
+  },
+  {
+   "id": "sie-e6d44445c6",
+   "source": "smithsonian-events",
+   "title": "Puro Ritmo! The Musical Journey of Salsa Exhibition Highlights Tour",
+   "desc": "Experience the rhythm, history, and energy of salsa music through a guided tour of \"&#161;Puro Ritmo! The Musical Journey of Salsa,\" a bilingual multimedia exhibition presented by the Smithsonian&#8217;s National Museum of the American Latino and on view in the Molina Family Latino Gallery at the National Museum of American History. This vibrant exhibition traces salsa&#8217;s journey from its Afr",
+   "start": "2027-02-13T10:30:00-05:00",
+   "end": "2027-02-13T11:30:00-05:00",
+   "venue": {
+    "name": "American History Museum",
+    "address": null,
+    "lat": null,
+    "lon": null
+   },
+   "age_min_m": null,
+   "age_max_m": null,
+   "cost": "free",
+   "setting": "out",
+   "weather": "unknown",
+   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D216809258",
+   "status": "draft",
+   "fetched_at": "2026-12-30T22:19:54.633Z"
+  },
+  {
+   "id": "sie-9d12fe2078",
+   "source": "smithsonian-events",
+   "title": "Puro Ritmo! The Musical Journey of Salsa Exhibition Highlights Tour",
+   "desc": "Experience the rhythm, history, and energy of salsa music through a guided tour of \"&#161;Puro Ritmo! The Musical Journey of Salsa,\" a bilingual multimedia exhibition presented by the Smithsonian&#8217;s National Museum of the American Latino and on view in the Molina Family Latino Gallery at the National Museum of American History. This vibrant exhibition traces salsa&#8217;s journey from its Afr",
+   "start": "2027-02-13T10:30:00-05:00",
+   "end": "2027-02-13T13:30:00-05:00",
+   "venue": {
+    "name": "American History Museum",
+    "address": null,
+    "lat": null,
+    "lon": null
+   },
+   "age_min_m": null,
+   "age_max_m": null,
+   "cost": "free",
+   "setting": "out",
+   "weather": "unknown",
+   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D216809651",
+   "status": "draft",
+   "fetched_at": "2026-12-30T22:19:54.633Z"
+  },
+  {
+   "id": "nps-f9589394f8",
+   "source": "nps-events",
+   "title": "Ranger Tours at the Old Stone House",
+   "desc": "Step back in time with a ranger-led tour of the Old Stone House, the oldest building in the nation’s capital. Discover what life was like in the 18th century as you explore its simple rooms, learn about early residents, and uncover the stories hidden within its stone walls. Perfect for visitors of all ages, this short tour offers a glimpse into everyday colonial life right in the heart of the city",
+   "start": "2027-02-13T11:30:00-05:00",
+   "end": "2027-02-13T12:00:00-05:00",
+   "venue": {
+    "name": "Rock Creek Park",
+    "address": null,
+    "lat": null,
+    "lon": null
+   },
+   "age_min_m": 0,
+   "age_max_m": null,
+   "cost": "free",
+   "setting": "out",
+   "weather": "any",
+   "url": "https://www.nps.gov/planyourvisit/event-search.htm",
+   "status": "draft",
+   "fetched_at": "2026-12-30T22:19:53.041Z"
+  },
+  {
+   "id": "sie-6bb0414b02",
+   "source": "smithsonian-events",
+   "title": "Maker Day at the National Portrait Gallery",
+   "desc": "Let&#8217;s get creative! Join us for a festival dedicated to the joy of creation and the Portrait Gallery&#8217;s &#8220;Spirit of Invention&#8221; special exhibition. We are filling the Kogod Courtyard with activities to ignite the spirit of invention in all of us, including printmaking that highlights inventors in U.S. history, an origami class inspired by the design of the Kogod Courtyard&#821",
+   "start": "2027-02-13T11:30:00-05:00",
+   "end": "2027-02-13T15:00:00-05:00",
+   "venue": {
+    "name": null,
+    "address": null,
+    "lat": null,
+    "lon": null
+   },
+   "age_min_m": 0,
+   "age_max_m": null,
+   "cost": "free",
+   "setting": "out",
+   "weather": "unknown",
+   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D214880851",
+   "status": "draft",
+   "fetched_at": "2026-12-30T22:19:54.633Z"
   }
  ]
 }
